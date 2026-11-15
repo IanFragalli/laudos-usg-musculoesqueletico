@@ -182,3 +182,10 @@
 - Novo atalho **Alt+Shift+P** (Imprimir / PDF), com `aria-keyshortcuts` e dica no botão. Sem conteúdo clínico novo.
 - Lateralidade "bilateral" avaliada e não implementada: o laudo tem um único conjunto de achados; título bilateral seria ambíguo (ver BACKLOG).
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless — atalho dispara a impressão (1 chamada), 0 erros de console.
+
+## 14/11/2026 (sábado — revisão)
+- Fila de push: os 3 patches (11–13/11) já estavam contidos na main (8a3ebdc, push de 13/11/2026); nada a reaplicar; fila do Projeto zerada. Último push: 13/11/2026.
+- Revisão de terminologia no `index.html`: uma divergência corrigida — "hipoecoico" → "hipoecogênico" no achado "Neuropatia compressiva do nervo interósseo posterior" (Cotovelo), igual aos demais 36 usos. "Rotura/rotura parcial", "tendão calcâneo", "anecoico/hiperecogênico/heterogêneo" seguem consistentes; sem "ruptura".
+- PENDENTE_REVISAO revisado: nenhum item resolvido sem decisão do Dr. Ian (ulnar, subescapular, FCU/pisiforme, bilateral, impressão em papel A4).
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — Cotovelo com o achado marcado (texto aparece), 0 erros de console, sem rolagem horizontal.
+- Fontes: nenhum conteúdo clínico novo.

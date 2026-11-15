@@ -111,3 +111,6 @@
 
 ## 12/11/2026 — Lembrete técnico do cotovelo (ESSR)
 - Dois itens novos no lembrete técnico (posicionamento do cotovelo; ulnar dinâmico/estresse em valgo do LCU), baseados no PDF ESSR do cotovelo (texto extraído ruidoso). Conferir redação e citação oficial [verificar]. Punho/mão, quadril e tornozelo seguem sem texto ESSR lido.
+
+## Sábado (14/11/2026) — revisão
+- Terminologia revisada; corrigido "hipoecoico" → "hipoecogênico" (Cotovelo, NIP). Nenhum item pendente foi resolvido sem decisão do Dr. Ian. Seguem em aberto: ulnar (limiar/posição), subescapular (Lafosse), FCU/pisiforme (PMIDs), "bilateral" (decisão de desenho), impressão em A4 com laudo longo, citações oficiais ESSR [verificar].
