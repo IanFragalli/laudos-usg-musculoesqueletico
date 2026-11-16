@@ -40,3 +40,5 @@
 - [ ] Tendão plantar (tendinopatia/rotura) e variantes do poplíteo: aguardar fonte com critérios US descritivos (novo, 11/11)
 - [x] (13/11/2026) Atalho Alt+Shift+P para Imprimir / PDF (junto de C/W/N)
 - [ ] Opção de lateralidade "bilateral": avaliada em 13/11 e NÃO feita — os achados são de um lado só; título 'bilateral' com um único conjunto de achados seria ambíguo. Requer decisão de desenho do Dr. Ian (achados por lado)
+- [x] (16/11/2026) Cotovelo: achado "Músculo ancôneo epitroclear (variante anatômica)" no grupo do nervo ulnar (Duran 2022, PMID 36151223; Debras 2024, PMID 39617122; Mezian 2021, PMID 34054704) — validar redação com o Dr. Ian
+- [ ] Ombro: tendinite calcária — fases (formativa/reabsortiva) e ruptura para a bursa: buscar fonte US com texto completo antes de inserir (novo, 16/11)

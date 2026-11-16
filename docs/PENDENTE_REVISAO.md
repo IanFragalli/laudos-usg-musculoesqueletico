@@ -118,3 +118,7 @@
 ## Domingo (15/11/2026) — busca de evidências
 - **Subescapular**: duas revisões sistemáticas (Saremi 2023, PMID 37009599; Farooqi 2021, PMID 34660823; só resumos) reforçam que a US é menos acurada no subescapular (acurácia ~0,76; sensibilidade agrupada 0,39 em 1 estudo). Sustenta uma nota de limitação, mas continua sem critérios descritivos em texto completo. Decisão do Dr. Ian pendente (achado "Rotura do subescapular" e/ou nota de limitação).
 - **Nervo supraescapular / cisto espinoglenoidal (Ombro)**: apenas relatos de caso e revisão de RM (PMIDs 41602926, 37468872, 32241664). Proposta: achado "Cisto paralabral no entalhe espinoglenoidal com atrofia/edema do infraespinhal" — NÃO inserido; aguarda texto completo com critérios de US e decisão do Dr. Ian.
+
+## Segunda (16/11/2026) — ombro e cotovelo
+- Inserido: Cotovelo, grupo "Nervo ulnar", achado **Músculo ancôneo epitroclear (variante anatômica)** (descrição anatômica + opção manual "sem sinais / com sinais de compressão", medida opcional do nervo). Fontes: Duran 2022 (PMID 36151223), Debras 2024 (PMID 39617122), Mezian 2021 (PMID 34054704), Gao 2021 (PMID 33749099), Cammarata 2019 (PMID 31140982). Só resumos lidos. Dr. Ian: validar redação e a escolha manual "sem sinais / com sinais de compressão"; o achado não tem critérios US quantitativos [verificar]; o app não afirma que o músculo causa a neuropatia (Debras 2024 o considera variante não patológica).
+- Calcificação do manguito (fases de reabsorção/ruptura para a bursa): busca no PubMed sem resultado direto; nada inserido.

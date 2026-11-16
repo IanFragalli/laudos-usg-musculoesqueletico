@@ -194,3 +194,9 @@
 - Fila de push: patch 001 (14/11, terminologia) aplicado com `git am` sobre a main (8a3ebdc). Último push: 13/11/2026.
 - Busca no PubMed (subescapular; nervo supraescapular/cisto espinoglenoidal): apenas resumos lidos; evidência fraca ou sem critérios US → nada inserido em `index.html`. Registrado em REFERENCIAS e PENDENTE_REVISAO.
 - Testes: `verificar_integridade.js` e carga do HTML : integridade OK (13 segmentos, 39 catálogos); Chromium headless carrega com 0 erros de console; sem alteração de código hoje.
+
+## 16/11/2026 (segunda — conteúdo clínico: ombro e cotovelo)
+- Fila de push: patches 001 (14/11, terminologia) e 002 (15/11, evidências) aplicados sobre a main (8a3ebdc); o 002 foi reaplicado manualmente (mesmo conteúdo). Último push: 13/11/2026.
+- Cotovelo: novo achado **Músculo ancôneo epitroclear (variante anatômica)** no grupo "Nervo ulnar", com `dx` e medida opcional do nervo; redação descritiva, sem limiar numérico. Fontes (resumos lidos): Duran 2022 (PMID 36151223), Debras 2024 (PMID 39617122), Mezian 2021 (PMID 34054704), Gao 2021 (PMID 33749099), Cammarata 2019 (PMID 31140982). Ver REFERENCIAS e PENDENTE_REVISAO.
+- Ombro: busca sobre fases da tendinite calcária/ruptura para a bursa sem resultado útil; nada inserido (backlog).
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — Cotovelo normal e com o achado marcado (texto e impressão), 0 erros de console, sem rolagem horizontal.
