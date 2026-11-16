@@ -189,3 +189,8 @@
 - PENDENTE_REVISAO revisado: nenhum item resolvido sem decisão do Dr. Ian (ulnar, subescapular, FCU/pisiforme, bilateral, impressão em papel A4).
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — Cotovelo com o achado marcado (texto aparece), 0 erros de console, sem rolagem horizontal.
 - Fontes: nenhum conteúdo clínico novo.
+
+## 15/11/2026 (domingo — busca de evidências)
+- Fila de push: patch 001 (14/11, terminologia) aplicado com `git am` sobre a main (8a3ebdc). Último push: 13/11/2026.
+- Busca no PubMed (subescapular; nervo supraescapular/cisto espinoglenoidal): apenas resumos lidos; evidência fraca ou sem critérios US → nada inserido em `index.html`. Registrado em REFERENCIAS e PENDENTE_REVISAO.
+- Testes: `verificar_integridade.js` e carga do HTML : integridade OK (13 segmentos, 39 catálogos); Chromium headless carrega com 0 erros de console; sem alteração de código hoje.

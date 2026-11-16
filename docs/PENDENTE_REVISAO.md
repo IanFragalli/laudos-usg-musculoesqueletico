@@ -114,3 +114,7 @@
 
 ## Sábado (14/11/2026) — revisão
 - Terminologia revisada; corrigido "hipoecoico" → "hipoecogênico" (Cotovelo, NIP). Nenhum item pendente foi resolvido sem decisão do Dr. Ian. Seguem em aberto: ulnar (limiar/posição), subescapular (Lafosse), FCU/pisiforme (PMIDs), "bilateral" (decisão de desenho), impressão em A4 com laudo longo, citações oficiais ESSR [verificar].
+
+## Domingo (15/11/2026) — busca de evidências
+- **Subescapular**: duas revisões sistemáticas (Saremi 2023, PMID 37009599; Farooqi 2021, PMID 34660823; só resumos) reforçam que a US é menos acurada no subescapular (acurácia ~0,76; sensibilidade agrupada 0,39 em 1 estudo). Sustenta uma nota de limitação, mas continua sem critérios descritivos em texto completo. Decisão do Dr. Ian pendente (achado "Rotura do subescapular" e/ou nota de limitação).
+- **Nervo supraescapular / cisto espinoglenoidal (Ombro)**: apenas relatos de caso e revisão de RM (PMIDs 41602926, 37468872, 32241664). Proposta: achado "Cisto paralabral no entalhe espinoglenoidal com atrofia/edema do infraespinhal" — NÃO inserido; aguarda texto completo com critérios de US e decisão do Dr. Ian.
