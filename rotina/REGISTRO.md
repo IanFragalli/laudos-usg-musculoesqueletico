@@ -200,3 +200,9 @@
 - Cotovelo: novo achado **Músculo ancôneo epitroclear (variante anatômica)** no grupo "Nervo ulnar", com `dx` e medida opcional do nervo; redação descritiva, sem limiar numérico. Fontes (resumos lidos): Duran 2022 (PMID 36151223), Debras 2024 (PMID 39617122), Mezian 2021 (PMID 34054704), Gao 2021 (PMID 33749099), Cammarata 2019 (PMID 31140982). Ver REFERENCIAS e PENDENTE_REVISAO.
 - Ombro: busca sobre fases da tendinite calcária/ruptura para a bursa sem resultado útil; nada inserido (backlog).
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — Cotovelo normal e com o achado marcado (texto e impressão), 0 erros de console, sem rolagem horizontal.
+
+## 17/11/2026 (terça — conteúdo clínico: punho/mão, quadril/coxa)
+- Fila de push: os 3 patches (14–16/11) já estavam contidos na main (1df5d4b, push de 16/11/2026); nada a reaplicar; fila do Projeto zerada. Último push: 16/11/2026.
+- Punho: novo achado **Tendinite calcária do flexor ulnar do carpo (pisiforme)** (Modelo B, complemento dos flexores, com `dx`; medida e hiperemia opcionais, sem limiar). Fontes (resumos lidos): Ahuja 2021 (PMID 34790305), Knobloch 2007 (PMID 17496066). Evidência fraca (séries/relatos pequenos). Ver REFERENCIAS e PENDENTE_REVISAO.
+- Buscas sem resultado útil hoje: De Quervain/síndrome da intersecção (US) e tendinopatia proximal dos isquiotibiais (acurácia US) — nada inserido.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 px — Punho (Modelo B) normal e com o achado marcado (texto e impressão), 0 erros de console.

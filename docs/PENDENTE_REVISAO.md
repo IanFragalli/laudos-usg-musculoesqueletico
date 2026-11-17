@@ -122,3 +122,7 @@
 ## Segunda (16/11/2026) — ombro e cotovelo
 - Inserido: Cotovelo, grupo "Nervo ulnar", achado **Músculo ancôneo epitroclear (variante anatômica)** (descrição anatômica + opção manual "sem sinais / com sinais de compressão", medida opcional do nervo). Fontes: Duran 2022 (PMID 36151223), Debras 2024 (PMID 39617122), Mezian 2021 (PMID 34054704), Gao 2021 (PMID 33749099), Cammarata 2019 (PMID 31140982). Só resumos lidos. Dr. Ian: validar redação e a escolha manual "sem sinais / com sinais de compressão"; o achado não tem critérios US quantitativos [verificar]; o app não afirma que o músculo causa a neuropatia (Debras 2024 o considera variante não patológica).
 - Calcificação do manguito (fases de reabsorção/ruptura para a bursa): busca no PubMed sem resultado direto; nada inserido.
+
+## Punho — tendinite calcária do FCU (17/11/2026)
+- Inserido (Punho, Modelo B, complemento "Item 1 — Tendões flexores"): "Tendinite calcária do flexor ulnar do carpo (pisiforme)", com medida e hiperemia ao Doppler opcionais. Fontes: Ahuja 2021 (PMID 34790305; série de 6 casos, resumo lido) e Knobloch 2007 (PMID 17496066; relato de caso). Evidência fraca; sem limiar numérico. Dr. Ian: validar redação e manter/remover. PMID de Wick 2011 não confirmado (não usado).
+- Redação não afirma sombra acústica como critério obrigatório validado: é descrição usual de calcificação; [verificar] se prefere "foco hiperecogênico".
