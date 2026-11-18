@@ -206,3 +206,9 @@
 - Punho: novo achado **Tendinite calcária do flexor ulnar do carpo (pisiforme)** (Modelo B, complemento dos flexores, com `dx`; medida e hiperemia opcionais, sem limiar). Fontes (resumos lidos): Ahuja 2021 (PMID 34790305), Knobloch 2007 (PMID 17496066). Evidência fraca (séries/relatos pequenos). Ver REFERENCIAS e PENDENTE_REVISAO.
 - Buscas sem resultado útil hoje: De Quervain/síndrome da intersecção (US) e tendinopatia proximal dos isquiotibiais (acurácia US) — nada inserido.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 px — Punho (Modelo B) normal e com o achado marcado (texto e impressão), 0 erros de console.
+
+## 18/11/2026 (quarta — conteúdo clínico: joelho, perna/panturrilha, tornozelo/pé)
+- Fila de push: patch 001 (17/11, FCU calcário) aplicado com `git am` sobre a main (1df5d4b). Último push: 16/11/2026.
+- Joelho: novo achado **Tendinopatia do semimembranoso / semitendinoso distal** (grupo "Tendões isquiotibiais mediais distais", "Outros achados", com `dx`; medida de espessura opcional, sem limiar). Fontes (resumos lidos): Mohammed 2025 (PMID 41018840), Melton 2016 (PMID 28040320, contexto). Ver REFERENCIAS e PENDENTE_REVISAO.
+- Não inserido: cisto ganglionar tibiofibular proximal (sem critérios US nas fontes); tenossinovite do FLH (PMID de Lee 2013 não localizado).
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — Joelho normal e com o achado marcado (texto e impressão diagnóstica), 0 erros de console, sem rolagem horizontal.

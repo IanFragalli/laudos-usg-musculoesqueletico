@@ -126,3 +126,9 @@
 ## Punho — tendinite calcária do FCU (17/11/2026)
 - Inserido (Punho, Modelo B, complemento "Item 1 — Tendões flexores"): "Tendinite calcária do flexor ulnar do carpo (pisiforme)", com medida e hiperemia ao Doppler opcionais. Fontes: Ahuja 2021 (PMID 34790305; série de 6 casos, resumo lido) e Knobloch 2007 (PMID 17496066; relato de caso). Evidência fraca; sem limiar numérico. Dr. Ian: validar redação e manter/remover. PMID de Wick 2011 não confirmado (não usado).
 - Redação não afirma sombra acústica como critério obrigatório validado: é descrição usual de calcificação; [verificar] se prefere "foco hiperecogênico".
+
+## Quarta-feira (18/11/2026) — joelho: isquiotibiais mediais distais — 1 achado inserido
+- **Inserido (Joelho, grupo "Tendões isquiotibiais mediais distais (região posteromedial)", em "Outros achados"): "Tendinopatia do semimembranoso / semitendinoso distal"** — texto descritivo (espessamento, hipoecogenicidade, perda parcial do padrão fibrilar; calcificações/neovascularização/líquido peritendíneo como opções). Base: Mohammed 2025 (PMID 41018840), só resumo lido; estudo transversal com controles, sem ponto de corte no resumo. [verificar] **Sem limiar numérico no app**: o Dr. Ian decide se deseja adotar um valor após conferir o texto completo (médias SM 7,17 mm vs 5,46 mm nos controles; população egípcia/saudita). Validar redação.
+- Não há linha própria dos isquiotibiais mediais no modelo normal.
+- **Não inserido**: cisto ganglionar da articulação tibiofibular proximal / neuropatia fibular — fontes (PMIDs 35696835, 36115036, 33796420) tratam de manejo e RM, sem critérios US descritivos. Aguarda fonte US com texto completo.
+- **Não inserido**: tenossinovite do FLH (Lee 2013) — PubMed não retornou o PMID; segue em aberto.

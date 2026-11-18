@@ -42,3 +42,5 @@
 - [ ] Opção de lateralidade "bilateral": avaliada em 13/11 e NÃO feita — os achados são de um lado só; título 'bilateral' com um único conjunto de achados seria ambíguo. Requer decisão de desenho do Dr. Ian (achados por lado)
 - [x] (16/11/2026) Cotovelo: achado "Músculo ancôneo epitroclear (variante anatômica)" no grupo do nervo ulnar (Duran 2022, PMID 36151223; Debras 2024, PMID 39617122; Mezian 2021, PMID 34054704) — validar redação com o Dr. Ian
 - [ ] Ombro: tendinite calcária — fases (formativa/reabsortiva) e ruptura para a bursa: buscar fonte US com texto completo antes de inserir (novo, 16/11)
+- [x] (18/11/2026) Joelho: achado "Tendinopatia do semimembranoso / semitendinoso distal" (Mohammed 2025, PMID 41018840, só resumo; Melton 2016, PMID 28040320) — validar redação e decidir sobre limiar de espessura com o Dr. Ian
+- [ ] Joelho: cisto ganglionar da articulação tibiofibular proximal / neuropatia fibular — buscar fonte US com texto completo antes de inserir (novo, 18/11)
