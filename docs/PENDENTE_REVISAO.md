@@ -132,3 +132,6 @@
 - Não há linha própria dos isquiotibiais mediais no modelo normal.
 - **Não inserido**: cisto ganglionar da articulação tibiofibular proximal / neuropatia fibular — fontes (PMIDs 35696835, 36115036, 33796420) tratam de manejo e RM, sem critérios US descritivos. Aguarda fonte US com texto completo.
 - **Não inserido**: tenossinovite do FLH (Lee 2013) — PubMed não retornou o PMID; segue em aberto.
+
+## 19/11/2026 — Lembrete técnico: punho, quadril e tornozelo (ESSR)
+- Três itens novos no lembrete técnico (posicionamento/dinâmica de punho, quadril e tornozelo), baseados nos PDFs ESSR (leitura por agente; trechos de figuras misturados no texto). Dr. Ian: conferir redação com o seu protocolo e a citação oficial das diretrizes (ano/periódico) [verificar]. Checklist de varredura por segmento (ordem das estruturas) segue pendente; faltam ESSR pé/mão e panturrilha/coxa.

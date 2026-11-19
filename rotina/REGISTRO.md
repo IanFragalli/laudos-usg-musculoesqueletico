@@ -212,3 +212,9 @@
 - Joelho: novo achado **Tendinopatia do semimembranoso / semitendinoso distal** (grupo "Tendões isquiotibiais mediais distais", "Outros achados", com `dx`; medida de espessura opcional, sem limiar). Fontes (resumos lidos): Mohammed 2025 (PMID 41018840), Melton 2016 (PMID 28040320, contexto). Ver REFERENCIAS e PENDENTE_REVISAO.
 - Não inserido: cisto ganglionar tibiofibular proximal (sem critérios US nas fontes); tenossinovite do FLH (PMID de Lee 2013 não localizado).
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — Joelho normal e com o achado marcado (texto e impressão diagnóstica), 0 erros de console, sem rolagem horizontal.
+
+## 19/11/2026 (quinta — rotinas de exame)
+- Fila de push: patches 001 (17/11) e 002 (18/11) aplicados com `git am` sobre a main (1df5d4b). Último push: 16/11/2026.
+- Lembrete técnico: três itens novos — posicionamento e dinâmica do **punho**, **quadril** e **tornozelo** (ESSR, PDFs wrist/hip/ankle lidos). Redação conservadora, só o que consta nos PDFs (sem manobra dinâmica para o quadril, pois o documento não traz).
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — lembrete exibe os 3 itens, 0 erros de console, sem rolagem horizontal. Nenhum achado/laudo alterado (mudança só no lembrete).
+- Fontes: ESSR Technical Guidelines (Wrist, Hip, Ankle). Ver REFERENCIAS e PENDENTE_REVISAO.
