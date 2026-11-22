@@ -218,3 +218,9 @@
 - Lembrete técnico: três itens novos — posicionamento e dinâmica do **punho**, **quadril** e **tornozelo** (ESSR, PDFs wrist/hip/ankle lidos). Redação conservadora, só o que consta nos PDFs (sem manobra dinâmica para o quadril, pois o documento não traz).
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — lembrete exibe os 3 itens, 0 erros de console, sem rolagem horizontal. Nenhum achado/laudo alterado (mudança só no lembrete).
 - Fontes: ESSR Technical Guidelines (Wrist, Hip, Ankle). Ver REFERENCIAS e PENDENTE_REVISAO.
+
+## 20/11/2026 (sexta — funcionalidades)
+- Fila de push: os 3 patches (17–19/11) já estavam contidos na main (f6c0fd0, push até 19/11/2026); nada a reaplicar; fila do Projeto zerada. Último push: 19/11/2026.
+- Nova função **Desfazer "Tudo normal"** (botão + Alt+Shift+Z, `aria-keyshortcuts`, aviso para leitor de tela): "Tudo normal" apagava todas as seleções do modelo sem volta; agora guarda uma cópia só em memória e restaura. A cópia é descartada em qualquer outra alteração ou troca de segmento/modelo. Sem conteúdo clínico novo.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — em 3 segmentos: marcar achado → Tudo normal → Desfazer restaura o laudo idêntico; botão some ao trocar de segmento; 0 erros de console, layout do celular sem rolagem horizontal.
+- Fontes: nenhuma (funcionalidade).

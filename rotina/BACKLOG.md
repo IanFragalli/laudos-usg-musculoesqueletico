@@ -44,3 +44,5 @@
 - [ ] Ombro: tendinite calcária — fases (formativa/reabsortiva) e ruptura para a bursa: buscar fonte US com texto completo antes de inserir (novo, 16/11)
 - [x] (18/11/2026) Joelho: achado "Tendinopatia do semimembranoso / semitendinoso distal" (Mohammed 2025, PMID 41018840, só resumo; Melton 2016, PMID 28040320) — validar redação e decidir sobre limiar de espessura com o Dr. Ian
 - [ ] Joelho: cisto ganglionar da articulação tibiofibular proximal / neuropatia fibular — buscar fonte US com texto completo antes de inserir (novo, 18/11)
+- [x] (20/11/2026) Botão "Desfazer Tudo normal" (Alt+Shift+Z): restaura as seleções do modelo atual após "Tudo normal"; descartado ao qualquer outra alteração ou troca de segmento (só em memória). Sem conteúdo clínico
+- [ ] Desfazer mais amplo (histórico de várias ações) e avisar antes de perder seleções ao trocar de segmento — avaliar (novo, 20/11)
