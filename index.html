@@ -279,6 +279,7 @@ mark.hit{background:#FFF3C4;color:inherit;border-radius:2px;padding:0 1px}
   .ln,.blk,.ex-title,.pfield{break-inside:avoid}
   .ph{background:none}
 }
+.btn[hidden]{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none !important}}
 </style>
 </head>
@@ -296,6 +297,7 @@ mark.hit{background:#FFF3C4;color:inherit;border-radius:2px;padding:0 1px}
   <div class="act">
     <div class="field"><label for="timb">Cabeçalho</label><select id="timb"></select></div>
     <button class="btn" id="reset" type="button">Tudo normal</button>
+    <button class="btn" id="desfazer" type="button" hidden aria-keyshortcuts="Alt+Shift+Z" title="Restaura as seleções que havia antes de “Tudo normal” [Alt+Shift+Z]">Desfazer “Tudo normal”</button>
     <button class="btn" id="novoPac" type="button" aria-keyshortcuts="Alt+Shift+N" title="Limpa paciente, datas e solicitante (o laudo permanece) [Alt+Shift+N]">Novo paciente</button>
     <button class="btn" id="copiar" type="button" aria-keyshortcuts="Alt+Shift+C" title="Copia o laudo como texto simples (nada é enviado a servidores) [Alt+Shift+C]">Copiar texto</button>
     <button class="btn" id="baixarDoc" type="button" aria-keyshortcuts="Alt+Shift+W" title="Baixa o laudo como documento do Word (.doc), gerado no próprio navegador [Alt+Shift+W]">Baixar Word</button>
@@ -915,6 +917,7 @@ function linha(n, t, mudou) {
 }
 
 function render() {
+  if (typeof undoReset !== "undefined" && undoReset) limparUndo();
   const s = estado(), m = mod(), ls = linhas(m);
   const br = v => v ? v.split("-").reverse().join("/") : "";
   [["oPac", ident.pac], ["oDt", br(ident.dt)], ["oEmi", br(ident.dt)], ["oNasc", br(ident.nasc)], ["oSol", ident.sol]]
@@ -982,8 +985,8 @@ addEventListener("keydown", e => {
     e.preventDefault(); busca.focus(); busca.select();
   }
 });
-/* atalhos da barra (Alt+Shift+C copiar, W Word, N novo paciente, P imprimir/PDF); usa e.code para independer do teclado/Option do Mac */
-const ATALHOS = { KeyC: "#copiar", KeyW: "#baixarDoc", KeyN: "#novoPac", KeyP: "#imprimir" };
+/* atalhos da barra (Alt+Shift+C copiar, W Word, N novo paciente, P imprimir/PDF, Z desfazer "Tudo normal"); usa e.code para independer do teclado/Option do Mac */
+const ATALHOS = { KeyC: "#copiar", KeyW: "#baixarDoc", KeyN: "#novoPac", KeyP: "#imprimir", KeyZ: "#desfazer" };
 addEventListener("keydown", e => {
   if (!(e.altKey && e.shiftKey) || e.ctrlKey || e.metaKey || !ATALHOS[e.code]) return;
   e.preventDefault(); $(ATALHOS[e.code]).click();
@@ -1052,10 +1055,21 @@ btnManual.onclick = () => {
   s.imprManual = s.imprManual === null ? conclusoes().join("\n") : null;
   montarConsole(); render();
 };
+/* desfazer "Tudo normal": guarda uma cópia (só em memória) do modelo atual; qualquer outra alteração a descarta */
+let undoReset = null;
+function limparUndo() { undoReset = null; desfazer.hidden = true; }
 $("#reset").onclick = () => {
-  const s = estado();
+  const s = estado(), k = chave(), snap = JSON.stringify(s);
   s.itens.forEach(it => { it.prev = it.sel.slice(); it.sel = []; it.livres = []; it.normal = true; });
   s.extras = []; s.slots = {}; s.med = {}; s.fill = {}; s.editando = {}; s.imprManual = null; s.recs = []; montarChipsRec(); montarConsole(); render();
+  undoReset = { k, snap }; desfazer.hidden = false;
+  avisoBar.textContent = "Todos os itens voltaram ao normal. Use Desfazer (Alt+Shift+Z) para restaurar.";
+};
+$("#desfazer").onclick = () => {
+  if (!undoReset || undoReset.k !== chave()) { limparUndo(); return; }
+  store[undoReset.k] = JSON.parse(undoReset.snap); limparUndo();
+  montarChipsRec(); montarConsole(); render();
+  avisoBar.textContent = "Seleções anteriores restauradas.";
 };
 $("#novoPac").onclick = () => {
   ["pac", "dt", "nasc", "sol"].forEach(k => { ident[k] = ""; $("#" + k).value = ""; });
