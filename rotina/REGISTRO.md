@@ -224,3 +224,10 @@
 - Nova função **Desfazer "Tudo normal"** (botão + Alt+Shift+Z, `aria-keyshortcuts`, aviso para leitor de tela): "Tudo normal" apagava todas as seleções do modelo sem volta; agora guarda uma cópia só em memória e restaura. A cópia é descartada em qualquer outra alteração ou troca de segmento/modelo. Sem conteúdo clínico novo.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — em 3 segmentos: marcar achado → Tudo normal → Desfazer restaura o laudo idêntico; botão some ao trocar de segmento; 0 erros de console, layout do celular sem rolagem horizontal.
 - Fontes: nenhuma (funcionalidade).
+
+## 21/11/2026 (sábado — revisão)
+- Fila de push: patch 001 (20/11, Desfazer "Tudo normal") reaplicado manualmente sobre a main (f6c0fd0; mesmo conteúdo, mesmos 2 commits lógicos). Último push: 19/11/2026.
+- Revisão de terminologia/ortografia no `index.html` (1518 textos de achados/frases): sem "ruptura", sem palavras duplicadas, sem pontuação estranha (além dos campos "....." de medida), grafia de "hipoecogênico/hiperecogênico/isoecogênico" consistente. Observação: "anecoico/anecoica" (33 usos) convive com o padrão "-ecogênico" das demais; é grafia usual e foi mantida — decidir com o Dr. Ian se prefere "anecogênico".
+- PENDENTE_REVISAO revisado: nenhum item resolvido sem decisão do Dr. Ian (ulnar, subescapular, FCU/pisiforme, bilateral, A4, citações ESSR, calcário do poplíteo, isquiotibiais mediais, ancôneo epitroclear).
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — marcar achado → Tudo normal → Desfazer restaura o laudo idêntico, 0 erros de console, sem rolagem horizontal. Nenhuma alteração de código hoje.
+- Fontes: nenhum conteúdo clínico novo.

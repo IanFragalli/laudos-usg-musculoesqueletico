@@ -135,3 +135,7 @@
 
 ## 19/11/2026 — Lembrete técnico: punho, quadril e tornozelo (ESSR)
 - Três itens novos no lembrete técnico (posicionamento/dinâmica de punho, quadril e tornozelo), baseados nos PDFs ESSR (leitura por agente; trechos de figuras misturados no texto). Dr. Ian: conferir redação com o seu protocolo e a citação oficial das diretrizes (ano/periódico) [verificar]. Checklist de varredura por segmento (ordem das estruturas) segue pendente; faltam ESSR pé/mão e panturrilha/coxa.
+
+## 21/11/2026 — revisão de sábado
+- Terminologia: "anecoico/anecoica" (33 usos) vs. padrão "-ecogênico" do restante do app. Mantido por ser grafia usual; Dr. Ian decide se padroniza para "anecogênico".
+- Sem outros itens resolvidos; lista acima permanece em aberto.
