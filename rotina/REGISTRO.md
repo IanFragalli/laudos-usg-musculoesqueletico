@@ -231,3 +231,8 @@
 - PENDENTE_REVISAO revisado: nenhum item resolvido sem decisão do Dr. Ian (ulnar, subescapular, FCU/pisiforme, bilateral, A4, citações ESSR, calcário do poplíteo, isquiotibiais mediais, ancôneo epitroclear).
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — marcar achado → Tudo normal → Desfazer restaura o laudo idêntico, 0 erros de console, sem rolagem horizontal. Nenhuma alteração de código hoje.
 - Fontes: nenhum conteúdo clínico novo.
+
+## 22/11/2026 (domingo — busca de evidências)
+- Fila de push: patches 001 (20/11) e 002 (21/11) reaplicados manualmente sobre a main (f6c0fd0; mesmo conteúdo, 3 commits). Último push: 19/11/2026.
+- Busca no PubMed (tendinite calcária do ombro; cisto tibiofibular proximal): só resumos lidos; Farin 1995 (PMID 7707483) e Chiou 2010 (PMID 20032222) dão base para descritor de morfologia, mas não para fases. Nada inserido em `index.html`; propostas em PENDENTE_REVISAO e REFERENCIAS.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 px — marcar achado → Tudo normal → Desfazer restaura relatório e impressão idênticos, 0 erros de console. Nenhuma alteração de código hoje.

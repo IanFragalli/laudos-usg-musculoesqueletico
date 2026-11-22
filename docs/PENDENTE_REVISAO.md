@@ -139,3 +139,7 @@
 ## 21/11/2026 — revisão de sábado
 - Terminologia: "anecoico/anecoica" (33 usos) vs. padrão "-ecogênico" do restante do app. Mantido por ser grafia usual; Dr. Ian decide se padroniza para "anecogênico".
 - Sem outros itens resolvidos; lista acima permanece em aberto.
+
+## 22/11/2026 — domingo, busca de evidências (nada inserido)
+- **Ombro, tendinite calcária — morfologia à US**: proposta de descritor "forma do depósito" (arciforme / fragmentada-puntiforme / nodular / cística), com sombra acústica nítida/tênue/ausente (Chiou 2010, PMID 20032222; Farin 1995, PMID 7707483, resumos). Farin conclui que a US não classifica fase formativa/reabsortiva → NÃO inserir fases. Aguarda texto completo e decisão do Dr. Ian.
+- **Joelho, cisto tibiofibular proximal/neuropatia fibular**: só relato de caso (PMID 16149036) e anatomia (PMID 32691096); sem critérios US → nada inserido.
