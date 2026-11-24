@@ -48,3 +48,5 @@
 - [ ] Desfazer mais amplo (histórico de várias ações) e avisar antes de perder seleções ao trocar de segmento — avaliar (novo, 20/11)
 - [ ] Ombro: descritor de morfologia do depósito calcário (arco/fragmentado/nodular/cístico; sombra) — Chiou 2010 (PMID 20032222), Farin 1995 (PMID 7707483); ler texto completo antes de inserir; fases NÃO classificáveis por US (novo, 22/11)
 - [ ] Cotovelo: plica posterolateral (impacto radioumeral) — só há critérios de RM (PMIDs 33038495, 28622337); buscar fonte de US antes de inserir (novo, 23/11)
+- [x] (24/11/2026) Punho: achado "Tendinopatia / tenossinovite do extensor ulnar do carpo" (Garcia-Elias 2015, PMID 26344160; Marth 2025, PMID 39933717; Thirumavalavan 2023, PMID 37226412; só resumos) — validar redação com o Dr. Ian; sem limiar
+- [ ] Quadril/coxa: buscar fonte US com texto completo para miosite ossificante e tendinopatia do sartório/TFL antes de inserir (novo, 24/11)

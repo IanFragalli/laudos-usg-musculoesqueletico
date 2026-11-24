@@ -241,3 +241,9 @@
 - Fila de push: os 3 patches do Projeto (001–003, 20–22/11) já estavam contidos na main (33ed844); nada a reaplicar; fila zerada. Último push: ~22/11/2026.
 - Busca no PubMed (plica posterolateral do cotovelo; bíceps longo/ombro): só resumos. Critérios de plica existem apenas para RM (Kholinne 2021, PMID 33038495; Choi 2017, PMID 28622337); sem critério de US → nada inserido em `index.html`. Proposta em PENDENTE_REVISAO; fontes em REFERENCIAS.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); sem alteração de código.
+
+## 24/11/2026 (terça — conteúdo clínico: punho/mão, quadril/coxa)
+- Fila de push: patch 001 (23/11, plica do cotovelo) aplicado com `git am` sobre a main (33ed844). Último push: ~22/11/2026.
+- Punho (Modelo B): novo achado **Tendinopatia / tenossinovite do extensor ulnar do carpo** no grupo "Item 5 — Compartimentos extensores", com `dx`; espessura, líquido na bainha e hiperemia opcionais, sem limiar numérico. Fontes (resumos lidos): Garcia-Elias 2015 (PMID 26344160), Marth 2025 (PMID 39933717), Thirumavalavan 2023 (PMID 37226412). Ver REFERENCIAS e PENDENTE_REVISAO.
+- Quadril/mão: conferidos achados existentes (gatilho, Morel-Lavallée, glúteos, adutores etc. já cobertos); Docking 2019 (PMID 30763889) só reforça a cautela já presente. Nada mais inserido.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — Punho Modelo B: laudo normal e com o achado marcado (substitui o item 2.a "sexto túnel"; impressão diagnóstica correta), 0 erros de console, sem rolagem horizontal.
