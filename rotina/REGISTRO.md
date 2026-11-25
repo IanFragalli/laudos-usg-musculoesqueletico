@@ -247,3 +247,9 @@
 - Punho (Modelo B): novo achado **Tendinopatia / tenossinovite do extensor ulnar do carpo** no grupo "Item 5 — Compartimentos extensores", com `dx`; espessura, líquido na bainha e hiperemia opcionais, sem limiar numérico. Fontes (resumos lidos): Garcia-Elias 2015 (PMID 26344160), Marth 2025 (PMID 39933717), Thirumavalavan 2023 (PMID 37226412). Ver REFERENCIAS e PENDENTE_REVISAO.
 - Quadril/mão: conferidos achados existentes (gatilho, Morel-Lavallée, glúteos, adutores etc. já cobertos); Docking 2019 (PMID 30763889) só reforça a cautela já presente. Nada mais inserido.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — Punho Modelo B: laudo normal e com o achado marcado (substitui o item 2.a "sexto túnel"; impressão diagnóstica correta), 0 erros de console, sem rolagem horizontal.
+
+## 25/11/2026 (quarta — conteúdo clínico: joelho, perna/panturrilha, tornozelo/pé)
+- Fila de push: patches 001 (23/11) e 002 (24/11) do Projeto aplicados sobre a main (33ed844) — o 002 precisou de `git apply -C1` por diferença de contexto no REGISTRO.md. Último push: ~22/11/2026.
+- Tornozelo: novo achado **Tenossinovite do flexor longo do hálux (FLH)** (grupo Itens 5 e 7), com `dx`, sem limiar numérico; lâmina líquida opcional em branco. Fontes (resumos lidos): Ishibashi 2023 (PMID 36368844), Maquirriain 2005 (PMID 16224109), McGuire 2025 (PMID 40720335). Corte de 2,71 mm (Park 2025, PMID 40405501) é de RM → não usado.
+- Joelho (popliteofibular, PMIDs 35119143 e 40414466) e sesamoides do hálux (PMID 32583133): sem critério de US → nada inserido; proposta em PENDENTE_REVISAO.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — Tornozelo: laudo normal e com o achado FLH marcado (impressão diagnóstica "Tenossinovite do flexor longo do hálux"), 0 erros de console, sem rolagem horizontal.

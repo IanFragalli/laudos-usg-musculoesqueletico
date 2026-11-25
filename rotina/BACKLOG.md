@@ -28,7 +28,7 @@
 - [x] (27/10/2026) Quadril: achado "Aumento do músculo piriforme" (Zhang 2019, PMID 30663080) — validar redação com o Dr. Ian
 - [x] (17/11/2026) Punho: tendinite calcária do FCU no pisiforme inserida (Ahuja 2021, PMID 34790305 confirmado, só resumo; Knobloch 2007, PMID 17496066) — validar com o Dr. Ian. Wick 2011 não confirmado; tendinopatia/entesopatia não calcária do FCU segue sem fonte
 - [x] (10/11/2026) Quadril: achado "Espaço isquiofemoral reduzido" (Wu 2022, PMID 36611431, texto lido; sem limiar numérico) — validar redação com o Dr. Ian; cortes numéricos de US/RM aguardam conferência dos originais
-- [ ] Tornozelo: achado "Tenossinovite do FLH" separado e/ou espessura >3 mm (Lee 2013) — aguardar decisão do Dr. Ian e PMID (novo, 28/10)
+- [x] (25/11/2026) Tornozelo: achado "Tenossinovite do flexor longo do hálux (FLH)" inserido sem limiar (PMIDs 36368844, 16224109, 40720335; resumos) — validar redação com o Dr. Ian. Em aberto: espessura >3 mm (Lee 2013, sem PMID; corte de RM 2,71 mm de Park 2025, PMID 40405501, não transponível)
 - [ ] Joelho: item de rotina de exame com referência anatômica do ligamento popliteofibular (Pękala 2022, PMID 34146118) — aguardar decisão (novo, 28/10)
 - [x] (30/10/2026) Botão "Copiar texto" (laudo em texto simples) e "Novo paciente" (limpa identificação)
 - [x] (30/10/2026) Exportar laudo em Word: botão "Baixar Word" gera .doc (HTML aceito pelo Word) offline, com cabeçalho do serviço. Falta validar a aparência no Word do Dr. Ian e, se desejado, .docx nativo
@@ -50,3 +50,4 @@
 - [ ] Cotovelo: plica posterolateral (impacto radioumeral) — só há critérios de RM (PMIDs 33038495, 28622337); buscar fonte de US antes de inserir (novo, 23/11)
 - [x] (24/11/2026) Punho: achado "Tendinopatia / tenossinovite do extensor ulnar do carpo" (Garcia-Elias 2015, PMID 26344160; Marth 2025, PMID 39933717; Thirumavalavan 2023, PMID 37226412; só resumos) — validar redação com o Dr. Ian; sem limiar
 - [ ] Quadril/coxa: buscar fonte US com texto completo para miosite ossificante e tendinopatia do sartório/TFL antes de inserir (novo, 24/11)
+- [ ] Joelho: ligamento popliteofibular e canto posterolateral à US — sem critério de US (PMIDs 35119143, 40414466); sesamoides do hálux (PMID 32583133) — buscar fonte de US (novo, 25/11)

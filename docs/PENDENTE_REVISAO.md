@@ -153,3 +153,7 @@
 - Armadilha a considerar (RM, não US): sinal central aumentado do ECU por tecido fibrovascular normal (Marth 2025) — não transposto para o app.
 - **Quadril, glúteo médio**: Docking 2019 (PMID 30763889; n=26) mostra que US e RM diferenciam mal tendinose de rotura parcial; reforça cautela já existente nas frases de "Tendinopatia/Rotura parcial glútea". Nada alterado.
 - Buscas sem resultado novo útil: dedo em gatilho/polia A1 e Morel-Lavallée (já cobertos no app); miosite ossificante à US (sem resultados no PubMed pela consulta).
+
+## 25/11/2026 — quarta, tornozelo/pé/joelho
+- **Inserido, a validar com o Dr. Ian**: tornozelo, achado "Tenossinovite do flexor longo do hálux (FLH)" (grupo Itens 5 e 7). Frase sem limiar numérico; medida opcional de lâmina líquida em branco ("..... mm"). Fontes: revisões de impacto posterior (PMIDs 36368844, 16224109, resumos) e relato de casos com US (PMID 40720335). O corte de 2,71 mm do FLH (Park 2025, PMID 40405501) é de RM e **não** foi usado; o corte de >3 mm de Lee 2013 segue sem PMID localizado. Frase termina com "Correlacionar com impacto posterior do tornozelo / os trigonum" — manter ou retirar?
+- **Não inserido**: ligamento popliteofibular (PMIDs 35119143, 40414466: anatomia/consenso, RM; sem critério de US) e sesamoides do hálux (PMID 32583133: revisão multimodal; sem critério de US; "sesamoidite" mal definida).
