@@ -276,3 +276,9 @@
 - Fila de push: patches 001–006 do Projeto (23–28/11) reaplicados sobre a main (33ed844): 002 e 003 com `git am`; 001, 004, 005 e 006 (inline no Projeto) reconstruídos a partir do texto (conteúdo equivalente; hashes diferem). Main ainda em 33ed844 → último push ~22/11/2026 (7 dias).
 - Busca no PubMed: miosite ossificante (PMIDs 20486028, 30204632, 40967835, 36194245) e tendinopatia do sartório/TFL (sem fonte de US). Só resumos, sem critérios de US → nada inserido em `index.html`; proposta em PENDENTE_REVISAO; fontes em REFERENCIAS.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 596 laudos (580 achados), 0 erros de console. Sem alteração de código hoje.
+
+## 30/11/2026 (segunda — conteúdo clínico: ombro e cotovelo)
+- Fila de push: patches 001–007 do Projeto (23–29/11) reaplicados sobre a main (33ed844): 002 e 003 com `git am`; 001, 004, 005, 006 e 007 (inline no Projeto) reconstruídos a partir do texto (conteúdo equivalente; hashes diferem). Main ainda em 33ed844 → último push ~22/11/2026 (8 dias).
+- Ombro: novo achado **Restrição da rotação externa à varredura dinâmica** (Item 4, cápsula/intervalo rotador, com `dx`), sem limiar numérico e com ressalva de diagnóstico clínico. Fonte (resumo): Tandon 2017 (PMID 28900523). Limiar do CHL não usado (números inconsistentes no resumo; corte de RM não transponível). Ver REFERENCIAS e PENDENTE_REVISAO.
+- Cotovelo: sem alteração (plica só RM, já registrada em 23/11).
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 597 laudos (581 achados), 0 erros de console; laudo do Ombro com o achado marcado mostra a frase e a impressão correspondente.

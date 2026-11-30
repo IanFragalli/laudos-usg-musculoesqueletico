@@ -56,3 +56,5 @@
 - [x] (28/11/2026) Painel consolidado de decisões em aberto no topo de `docs/PENDENTE_REVISAO.md` (A–E) e script `rotina/teste_navegador.js` (teste de fumaça de todos os achados no Chromium). Sem conteúdo clínico
 - [ ] Usar o `teste_navegador.js` no 390 px (celular) e com impressão A4 — avaliar (novo, 28/11)
 - [ ] Coxa: miosite ossificante — ler texto completo de Tyler 2010 (PMID 20486028) / Palermi 2025 (PMID 40967835) para critérios de US antes de inserir; sartório/TFL sem fonte de US (novo, 29/11)
+- [x] (30/11/2026) Ombro: achado "Restrição da rotação externa à varredura dinâmica" (capsulite adesiva; Tandon 2017, PMID 28900523, só resumo) — validar redação com o Dr. Ian; sem limiar
+- [ ] Ombro: limiar de espessura do ligamento coracoumeral à US — ler texto completo de Tandon 2017 (PMID 28900523) e Park 2017 (PMID 28687319) antes de qualquer número (novo, 30/11)
