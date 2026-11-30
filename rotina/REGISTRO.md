@@ -236,3 +236,8 @@
 - Fila de push: patches 001 (20/11) e 002 (21/11) reaplicados manualmente sobre a main (f6c0fd0; mesmo conteúdo, 3 commits). Último push: 19/11/2026.
 - Busca no PubMed (tendinite calcária do ombro; cisto tibiofibular proximal): só resumos lidos; Farin 1995 (PMID 7707483) e Chiou 2010 (PMID 20032222) dão base para descritor de morfologia, mas não para fases. Nada inserido em `index.html`; propostas em PENDENTE_REVISAO e REFERENCIAS.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 px — marcar achado → Tudo normal → Desfazer restaura relatório e impressão idênticos, 0 erros de console. Nenhuma alteração de código hoje.
+
+## 23/11/2026 (segunda — conteúdo clínico: ombro e cotovelo)
+- Fila de push: os 3 patches do Projeto (001–003, 20–22/11) já estavam contidos na main (33ed844); nada a reaplicar; fila zerada. Último push: ~22/11/2026.
+- Busca no PubMed (plica posterolateral do cotovelo; bíceps longo/ombro): só resumos. Critérios de plica existem apenas para RM (Kholinne 2021, PMID 33038495; Choi 2017, PMID 28622337); sem critério de US → nada inserido em `index.html`. Proposta em PENDENTE_REVISAO; fontes em REFERENCIAS.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); sem alteração de código.

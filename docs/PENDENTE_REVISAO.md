@@ -143,3 +143,7 @@
 ## 22/11/2026 — domingo, busca de evidências (nada inserido)
 - **Ombro, tendinite calcária — morfologia à US**: proposta de descritor "forma do depósito" (arciforme / fragmentada-puntiforme / nodular / cística), com sombra acústica nítida/tênue/ausente (Chiou 2010, PMID 20032222; Farin 1995, PMID 7707483, resumos). Farin conclui que a US não classifica fase formativa/reabsortiva → NÃO inserir fases. Aguarda texto completo e decisão do Dr. Ian.
 - **Joelho, cisto tibiofibular proximal/neuropatia fibular**: só relato de caso (PMID 16149036) e anatomia (PMID 32691096); sem critérios US → nada inserido.
+
+## 23/11/2026 — segunda, ombro/cotovelo (nada inserido)
+- **Cotovelo, plica sinovial posterolateral (impacto radioumeral)**: candidato a achado em "Cavidade articular". Fontes localizadas são de RM/artroscopia, não de US: Kholinne 2021 (PMID 33038495, revisão sistemática; espessura >3 mm e localização posterolateral e/ou cobertura >1/3 da cabeça do rádio, em RM) e Choi 2017 (PMID 28622337; dobra ≥3 mm e cobertura ≥30% da cabeça radial, em RM; prevalência alta também em assintomáticos). Sem critério ultrassonográfico validado → NÃO inserido; critérios de RM não devem ser transpostos para o laudo de US. Possível uso futuro: apenas descritor qualitativo, se houver fonte de US. Decisão do Dr. Ian.
+- Contexto de diagnóstico diferencial da dor lateral do cotovelo (Blonna 2025, PMID 39989092): 11% de erro diagnóstico em "epicondilite lateral" (instabilidade posterolateral, compressão do radial, plica, OCD) — apenas contexto; sem alteração de frases.
