@@ -55,3 +55,4 @@
 - [x] (27/11/2026) Aviso do navegador (beforeunload) ao fechar/recarregar a aba com identificação, achados, impressão livre, recomendações ou comparação preenchidos; não aparece com laudo vazio nem após "Tudo normal". Sem conteúdo clínico. Obs.: as seleções de cada segmento/modelo já são mantidas em memória ao trocar de segmento — o risco de perda é só ao fechar a aba (item de 20/11 "avisar ao trocar de segmento" fica atendido por esta mudança)
 - [x] (28/11/2026) Painel consolidado de decisões em aberto no topo de `docs/PENDENTE_REVISAO.md` (A–E) e script `rotina/teste_navegador.js` (teste de fumaça de todos os achados no Chromium). Sem conteúdo clínico
 - [ ] Usar o `teste_navegador.js` no 390 px (celular) e com impressão A4 — avaliar (novo, 28/11)
+- [ ] Coxa: miosite ossificante — ler texto completo de Tyler 2010 (PMID 20486028) / Palermi 2025 (PMID 40967835) para critérios de US antes de inserir; sartório/TFL sem fonte de US (novo, 29/11)

@@ -170,3 +170,10 @@ Só resumos lidos (PubMed). Achado inserido: tornozelo — "Tenossinovite do fle
 
 ## 26/11/2026 (quinta — rotinas de exame; nada inserido no app)
 - **Sconfienza LM, Albano D, Allen G, ... Tagliafico AS.** Clinical indications for musculoskeletal ultrasound updated in 2017 by European Society of Musculoskeletal Radiology (ESSR) consensus. *Eur Radiol* 2018;28(12):5338-5351. PMID 29876703; DOI 10.1007/s00330-018-5474-3. (Só resumo lido; consenso Delphi de indicações — evidência nível A: rotura dos tendões glúteos, cisto meniscal, instabilidade do tornozelo, rotura da placa plantar; elastografia sem nível A. Contexto; não é fonte de técnica.)
+
+## 29/11/2026 (domingo — coxa; nada inserido no app)
+Só resumos lidos (PubMed); ver PENDENTE_REVISAO.
+- **Tyler P, Saifuddin A.** The imaging of myositis ossificans. *Semin Musculoskelet Radiol* 2010;14(2):201-216. PMID 20486028; DOI 10.1055/s-0030-1253161. (Revisão; subtipos e achados em radiografia, US, cintilografia, TC e RM.)
+- **Devilbiss Z, Hess M, Ho GWK.** Myositis Ossificans in Sport: A Review. *Curr Sports Med Rep* 2018;17(9):290-295. PMID 30204632; DOI 10.1249/JSR.0000000000000515. (US como triagem precoce quando a radiografia é normal; RM padrão-ouro; braquial, quadríceps e adutores.)
+- **Palermi S, Scavone A, Anzà M, ... Pedret C.** Diagnostic ultrasound of muscle injuries: what the sports medicine clinician should know. *Br J Sports Med* 2025;59(24). PMID 40967835; DOI 10.1136/bjsports-2025-110255. (Revisão; abordagem passo a passo do laudo de US muscular; fibrose, hematoma, miosite ossificante.)
+- **Hesni S, Lindsay D, O'Donnell P, Saifuddin A.** Extra-skeletal osteosarcoma: a review. *Skeletal Radiol* 2023;52(4):633-648. PMID 36194245; DOI 10.1007/s00256-022-04193-4. (Contexto: simula miosite ossificante.)

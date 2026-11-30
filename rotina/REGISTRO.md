@@ -271,3 +271,8 @@
 - Revisão do PENDENTE_REVISAO: criado **painel consolidado** no topo (A achados a validar; B decisões de conteúdo; C material que o Dr. Ian pode fornecer; D sem fonte de US; E outros). Seções datadas mantidas.
 - Novo `rotina/teste_navegador.js`: teste de fumaça em Chromium headless — laudo normal de cada segmento/modelo e laudo com cada achado do banco marcado isoladamente. Resultado: 596 laudos (580 achados), 0 vazamentos de marcadores, 0 erros de console.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos). Fontes: nenhuma (revisão/ferramentas; sem conteúdo clínico novo).
+
+## 29/11/2026 (domingo — busca de evidências)
+- Fila de push: patches 001–006 do Projeto (23–28/11) reaplicados sobre a main (33ed844): 002 e 003 com `git am`; 001, 004, 005 e 006 (inline no Projeto) reconstruídos a partir do texto (conteúdo equivalente; hashes diferem). Main ainda em 33ed844 → último push ~22/11/2026 (7 dias).
+- Busca no PubMed: miosite ossificante (PMIDs 20486028, 30204632, 40967835, 36194245) e tendinopatia do sartório/TFL (sem fonte de US). Só resumos, sem critérios de US → nada inserido em `index.html`; proposta em PENDENTE_REVISAO; fontes em REFERENCIAS.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 596 laudos (580 achados), 0 erros de console. Sem alteração de código hoje.
