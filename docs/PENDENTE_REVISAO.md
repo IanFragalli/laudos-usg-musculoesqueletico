@@ -2,6 +2,39 @@
 
 (itens sem fonte confirmada ou com medidas a verificar)
 
+## Painel consolidado de decisões em aberto (revisão de 28/11/2026)
+Resumo do que depende do Dr. Ian. O detalhe e as fontes de cada item estão nas seções datadas abaixo (não foram apagadas).
+
+**A. Achados inseridos no app que aguardam validação de redação**
+- Ombro: cisto paralabral posterior (19/10). Cotovelo: tríceps distal (parcial/completo/ressalto), LCL lateral e frouxidão ulnoumeral, NIP/supinador (3 achados), ancôneo epitroclear.
+- Punho: ramo superficial do radial (Wartenberg/neuroma), tendinite calcária do FCU (evidência fraca: série de 6 casos), tendinopatia/tenossinovite do extensor ulnar do carpo.
+- Quadril: reto femoral proximal (rotura e tendinite calcária), aumento do piriforme, espaço isquiofemoral reduzido.
+- Joelho: bíceps femoral distal (inserção/bursa), tendinopatia calcária do poplíteo (relato de caso único; manter?), tendinopatia do semimembranoso/semitendinoso distal.
+- Perna/panturrilha: coleção interaponeurótica gastrocnêmio-sóleo. Tornozelo: tenossinovite do FLH (manter ou retirar o fecho "correlacionar com impacto posterior/os trigonum").
+- Lembrete técnico do exame (ombro, joelho, cotovelo, punho, quadril, tornozelo): conferir redação e a citação oficial das diretrizes ESSR [verificar].
+- Aviso do navegador ao fechar a aba (27/11): sem conteúdo clínico; apenas confirmar que o comportamento agrada.
+
+**B. Decisões de conteúdo (nada foi inserido até decidir)**
+1. Nervo ulnar: manter 10 mm² (Chang 2017 sustenta) e acrescentar nota de posição padronizada do cotovelo? PMIDs a confirmar.
+2. Subescapular: criar "Rotura do subescapular (Lafosse)" e/ou nota de limitação da US (PMIDs 37009599, 34660823).
+3. Ombro, calcificação: descritor de morfologia do depósito (Chiou 2010; Farin 1995); fases NÃO classificáveis por US.
+4. Bíceps distal: frase de recomendação de RM (FABS) em roturas parciais/duvidosas.
+5. Ramo superficial do radial: mencionar referência proximal de 1–4 mm² (Bae 2021) ou manter sem referência.
+6. Ligamento popliteofibular: apenas como item de rotina anatômica (Pękala 2021) ou nada.
+7. Linhas próprias no modelo normal para NIP/supinador, poplíteo e isquiotibiais mediais (hoje ficam só em "Outros achados").
+8. Opção "bilateral": requer decisão de desenho (achados por lado).
+9. Terminologia: padronizar "anecoico" → "anecogênico" (34 ocorrências)? "Tendinose"/"tendinopatia" coexistem de forma intencional.
+10. Achados sem `dx` (8 itens): confirmar que é intencional.
+
+**C. Dependem de material que o Dr. Ian pode fornecer**
+- PDFs ESSR atuais de pé, músculos e virilha (para técnica de pé/panturrilha/coxa e checklist de varredura por segmento).
+- PDFs de ulnar (meta-análise de CSA) e isquiofemoral (valores de corte), bloqueados para leitura automática.
+- Protocolo próprio do serviço para checklist de varredura por segmento.
+
+**D. Sem fonte de US suficiente (não inserir até haver)**: plica posterolateral do cotovelo (só RM), LCL lateral graduação estática, tendinopatia/rotura parcial do bíceps femoral distal, avulsão da EIAI/rotura distal do reto femoral, miosite ossificante e sartório/TFL, tendão plantar, cisto tibiofibular proximal, sesamoides do hálux, canto posterolateral.
+
+**E. Outros**: modelos `.docx` em `modelos-docx/` ainda sem os achados novos (ombro, cotovelo, joelho item 9, etc.); revisar impressão em A4 com laudo longo e timbrado; validar o .doc exportado no Word.
+
 - (16/10/2026) Frases rápidas do campo de comparação ("Sem alterações significativas…", "Evolução favorável/desfavorável…") são redação genérica, sem medidas; Dr. Ian deve validar o texto/terminologia de preferência.
 - (16/10/2026) Achados sem campo `dx` (Cotovelo 1, Punho 4, Coxa 1, Perna 1, Panturrilha 1): confirmar se é intencional.
 
