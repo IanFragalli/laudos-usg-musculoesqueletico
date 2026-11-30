@@ -52,3 +52,4 @@
 - [ ] Quadril/coxa: buscar fonte US com texto completo para miosite ossificante e tendinopatia do sartório/TFL antes de inserir (novo, 24/11)
 - [ ] Joelho: ligamento popliteofibular e canto posterolateral à US — sem critério de US (PMIDs 35119143, 40414466); sesamoides do hálux (PMID 32583133) — buscar fonte de US (novo, 25/11)
 - [ ] Lembrete técnico: itens de pé/antepé, panturrilha e coxa (músculos) — PDFs ESSR (foot/muscles/groin) indisponíveis em 26/11; aguardar PDFs anexados pelo Dr. Ian (novo, 26/11)
+- [x] (27/11/2026) Aviso do navegador (beforeunload) ao fechar/recarregar a aba com identificação, achados, impressão livre, recomendações ou comparação preenchidos; não aparece com laudo vazio nem após "Tudo normal". Sem conteúdo clínico. Obs.: as seleções de cada segmento/modelo já são mantidas em memória ao trocar de segmento — o risco de perda é só ao fechar a aba (item de 20/11 "avisar ao trocar de segmento" fica atendido por esta mudança)

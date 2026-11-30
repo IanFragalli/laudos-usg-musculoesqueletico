@@ -258,3 +258,9 @@
 - Fila de push: patches 001–003 do Projeto (23–25/11) aplicados sobre a main (33ed844). O 001 foi reconstruído manualmente (conteúdo equivalente; hash do commit difere do original). Último push: ~22/11/2026.
 - Lembrete técnico: nenhum item novo. PDFs ESSR de pé, músculos e virilha deram erro no site; busca no PubMed não achou fonte de técnica (só Sconfienza 2018, PMID 29876703, consenso de indicações). Pendência em PENDENTE_REVISAO; backlog atualizado.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); nenhuma alteração em `index.html`.
+
+## 27/11/2026 (sexta — funcionalidades)
+- Fila de push: patches 001–004 do Projeto (23–26/11) aplicados sobre a main (33ed844): 002 e 003 com `git am`; 001 e 004 (gravados inline no Projeto) reconstruídos a partir do texto (conteúdo equivalente; hashes diferem). Último push: ~22/11/2026 (5 dias).
+- Nova função: **aviso ao fechar/recarregar a aba** com laudo em andamento (`beforeunload`; função `temLaudoEmAndamento`). Nada é gravado em disco; o aviso é o padrão do navegador. Não aparece com laudo vazio nem depois de "Tudo normal". Confirmado que trocar de segmento já preserva as seleções (estado em `store`).
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — laudo normal em Tornozelo, Punho e Ombro, laudo alterado (item 1 desligado de "Normal"), preenchimento/limpeza de paciente e "Tudo normal": aviso dispara só quando há conteúdo; 0 erros de console.
+- Fontes: nenhuma (funcionalidade; sem conteúdo clínico).

@@ -40,6 +40,8 @@ Seleção de segmento/modelo/lado; identificação (paciente, data, solicitante)
 - 16/10/2026: campo **Comparação com exame anterior** (data, modalidade, frases rápidas, texto livre; só aparece na folha se preenchido).
 - 16/10/2026: identificação do paciente (nome, data, solicitante) agora vale para todos os segmentos da sessão (antes zerava ao trocar de segmento).
 
+- 27/11/2026: aviso do navegador ao fechar/recarregar a aba com laudo em andamento.
+
 ## Lacunas observadas (para o backlog)
 - Sem busca de achados/frases; sem checklist de varredura; sem exportação Word; sem persistência (por desenho, privacidade).
 - Cobertura de `dx`: alguns achados não têm `dx` (Cotovelo 23/24, Punho 34/38, Coxa, Perna e Panturrilha 25/26) — confirmar se é intencional (achados que não geram diagnóstico).
