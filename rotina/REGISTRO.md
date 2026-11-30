@@ -264,3 +264,10 @@
 - Nova função: **aviso ao fechar/recarregar a aba** com laudo em andamento (`beforeunload`; função `temLaudoEmAndamento`). Nada é gravado em disco; o aviso é o padrão do navegador. Não aparece com laudo vazio nem depois de "Tudo normal". Confirmado que trocar de segmento já preserva as seleções (estado em `store`).
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — laudo normal em Tornozelo, Punho e Ombro, laudo alterado (item 1 desligado de "Normal"), preenchimento/limpeza de paciente e "Tudo normal": aviso dispara só quando há conteúdo; 0 erros de console.
 - Fontes: nenhuma (funcionalidade; sem conteúdo clínico).
+
+## 28/11/2026 (sábado — revisão)
+- Fila de push: patches 001–005 do Projeto (23–27/11) aplicados sobre a main (33ed844) com `git am` (8 commits). 001, 004 e 005 estavam gravados inline no Projeto e foram reconstruídos a partir do texto (conteúdo equivalente; hashes diferem). Último push: ~22/11/2026 (6 dias).
+- Revisão de terminologia/ortografia: varredura mecânica no `index.html` (espaços duplos, vírgula solta, palavras repetidas, grafias sem acento, "ruptura", "hipoecoico", marcadores `[verificar]` vazados, medidas sem unidade) sem achados novos. Pendência de terminologia ("anecoico" × "anecogênico", 34 usos) segue para decisão do Dr. Ian; nada alterado em `index.html`.
+- Revisão do PENDENTE_REVISAO: criado **painel consolidado** no topo (A achados a validar; B decisões de conteúdo; C material que o Dr. Ian pode fornecer; D sem fonte de US; E outros). Seções datadas mantidas.
+- Novo `rotina/teste_navegador.js`: teste de fumaça em Chromium headless — laudo normal de cada segmento/modelo e laudo com cada achado do banco marcado isoladamente. Resultado: 596 laudos (580 achados), 0 vazamentos de marcadores, 0 erros de console.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos). Fontes: nenhuma (revisão/ferramentas; sem conteúdo clínico novo).

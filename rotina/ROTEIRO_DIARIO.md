@@ -9,7 +9,7 @@ Cada execução faz UM ciclo pequeno, seguro e documentado.
 3. O app é um arquivo único (`index.html`), offline. Não adicionar dependências externas nem enviar dados de pacientes a nenhum servidor.
 4. Conteúdo clínico: só inserir o que tiver fonte verificável (PubMed, consenso ou diretriz: ESSR, EFSUMB, SBR/CBR, AIUM, ACR). Registrar a referência em `docs/REFERENCIAS.md` (autor, ano, periódico, PMID/DOI). Sem fonte, não entra no app: vai para `docs/PENDENTE_REVISAO.md`.
 5. Medidas e critérios (espessuras, limiares, classificações) devem ser conferidos na fonte. Em dúvida, marcar "[verificar]" e listar em PENDENTE_REVISAO.
-6. Testar: abrir o HTML num navegador headless, gerar um laudo normal e um alterado por segmento tocado, e conferir ausência de erros no console. Não commitar se quebrar.
+6. Testar: abrir o HTML num navegador headless, gerar um laudo normal e um alterado por segmento tocado, e conferir ausência de erros no console. Não commitar se quebrar. Atalho: `node rotina/teste_navegador.js` gera o laudo normal de cada segmento/modelo e um laudo para CADA achado do banco (Chromium headless, ~1 min), conferindo vazamento de marcadores e erros de console; `node rotina/verificar_integridade.js` confere o banco de textos.
 7. Commit pequeno por melhoria, mensagem em português. Registrar tudo em `rotina/REGISTRO.md` com data, o que mudou e fonte.
 8. Enviar ao Ian um resumo curto: o que mudou, fontes, pendências de revisão.
 
