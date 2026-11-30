@@ -51,3 +51,4 @@
 - [x] (24/11/2026) Punho: achado "Tendinopatia / tenossinovite do extensor ulnar do carpo" (Garcia-Elias 2015, PMID 26344160; Marth 2025, PMID 39933717; Thirumavalavan 2023, PMID 37226412; só resumos) — validar redação com o Dr. Ian; sem limiar
 - [ ] Quadril/coxa: buscar fonte US com texto completo para miosite ossificante e tendinopatia do sartório/TFL antes de inserir (novo, 24/11)
 - [ ] Joelho: ligamento popliteofibular e canto posterolateral à US — sem critério de US (PMIDs 35119143, 40414466); sesamoides do hálux (PMID 32583133) — buscar fonte de US (novo, 25/11)
+- [ ] Lembrete técnico: itens de pé/antepé, panturrilha e coxa (músculos) — PDFs ESSR (foot/muscles/groin) indisponíveis em 26/11; aguardar PDFs anexados pelo Dr. Ian (novo, 26/11)

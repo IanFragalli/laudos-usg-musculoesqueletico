@@ -253,3 +253,8 @@
 - Tornozelo: novo achado **Tenossinovite do flexor longo do hálux (FLH)** (grupo Itens 5 e 7), com `dx`, sem limiar numérico; lâmina líquida opcional em branco. Fontes (resumos lidos): Ishibashi 2023 (PMID 36368844), Maquirriain 2005 (PMID 16224109), McGuire 2025 (PMID 40720335). Corte de 2,71 mm (Park 2025, PMID 40405501) é de RM → não usado.
 - Joelho (popliteofibular, PMIDs 35119143 e 40414466) e sesamoides do hálux (PMID 32583133): sem critério de US → nada inserido; proposta em PENDENTE_REVISAO.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); Chromium headless 1400 e 390 px — Tornozelo: laudo normal e com o achado FLH marcado (impressão diagnóstica "Tenossinovite do flexor longo do hálux"), 0 erros de console, sem rolagem horizontal.
+
+## 26/11/2026 (quinta — rotinas de exame)
+- Fila de push: patches 001–003 do Projeto (23–25/11) aplicados sobre a main (33ed844). O 001 foi reconstruído manualmente (conteúdo equivalente; hash do commit difere do original). Último push: ~22/11/2026.
+- Lembrete técnico: nenhum item novo. PDFs ESSR de pé, músculos e virilha deram erro no site; busca no PubMed não achou fonte de técnica (só Sconfienza 2018, PMID 29876703, consenso de indicações). Pendência em PENDENTE_REVISAO; backlog atualizado.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); nenhuma alteração em `index.html`.
