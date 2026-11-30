@@ -1071,6 +1071,17 @@ $("#desfazer").onclick = () => {
   montarChipsRec(); montarConsole(); render();
   avisoBar.textContent = "Seleções anteriores restauradas.";
 };
+/* aviso ao fechar/recarregar a aba com laudo em andamento (nada é gravado em disco; fechar apaga tudo) */
+function temLaudoEmAndamento() {
+  if (ident.pac.trim() || ident.dt || ident.nasc || ident.sol.trim()) return true;
+  return Object.values(store).some(s =>
+    s.itens.some(it => !it.normal || it.sel.length || it.livres.length) ||
+    s.extras.length || s.livresExtra.length || s.imprLivre.trim() || s.recs.length || s.comp.txt.trim());
+}
+window.addEventListener("beforeunload", e => {
+  if (!temLaudoEmAndamento()) return;
+  e.preventDefault(); e.returnValue = "";   /* o navegador mostra o texto padrão dele */
+});
 $("#novoPac").onclick = () => {
   ["pac", "dt", "nasc", "sol"].forEach(k => { ident[k] = ""; $("#" + k).value = ""; });
   render(); avisoBar.textContent = "Identificação do paciente limpa.";
