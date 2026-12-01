@@ -282,3 +282,9 @@
 - Ombro: novo achado **Restrição da rotação externa à varredura dinâmica** (Item 4, cápsula/intervalo rotador, com `dx`), sem limiar numérico e com ressalva de diagnóstico clínico. Fonte (resumo): Tandon 2017 (PMID 28900523). Limiar do CHL não usado (números inconsistentes no resumo; corte de RM não transponível). Ver REFERENCIAS e PENDENTE_REVISAO.
 - Cotovelo: sem alteração (plica só RM, já registrada em 23/11).
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 597 laudos (581 achados), 0 erros de console; laudo do Ombro com o achado marcado mostra a frase e a impressão correspondente.
+
+## 01/12/2026 (terça — conteúdo clínico: punho/mão, quadril/coxa)
+- Fila de push: os 8 patches do Projeto (23–30/11) já estavam contidos na main (ade927e; `git apply -R --check` do 008 confirma); nada a reaplicar; patches removidos do Projeto, fila zerada. Último push: 30/11/2026 (1 dia).
+- Punho: novo achado **Rotura da banda dorsal do ligamento escafossemilunar** (Item 6 — estruturas ósseas e ligamentares do carpo, com `dx`), sem limiar numérico. Fonte (resumo): Gitto 2024 (PMID 37001562). Ver REFERENCIAS e PENDENTE_REVISAO.
+- Coxa/quadril: miosite ossificante segue sem texto completo acessível (PMIDs 20486028, 40967835, 36194245 sem PMC); isquiotibiais proximais já cobertos. Nada inserido.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 598 laudos (582 achados), 0 erros de console.
