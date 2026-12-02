@@ -288,3 +288,9 @@
 - Punho: novo achado **Rotura da banda dorsal do ligamento escafossemilunar** (Item 6 — estruturas ósseas e ligamentares do carpo, com `dx`), sem limiar numérico. Fonte (resumo): Gitto 2024 (PMID 37001562). Ver REFERENCIAS e PENDENTE_REVISAO.
 - Coxa/quadril: miosite ossificante segue sem texto completo acessível (PMIDs 20486028, 40967835, 36194245 sem PMC); isquiotibiais proximais já cobertos. Nada inserido.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 598 laudos (582 achados), 0 erros de console.
+
+## 02/12/2026 (quarta — conteúdo clínico: joelho, perna/panturrilha, tornozelo/pé)
+- Fila de push: patch 001 do Projeto (01/12, ligamento escafossemilunar) aplicado com `git am` sobre a main (ade927e), 2 commits. Último push: 30/11/2026 (2 dias).
+- Tornozelo (Item 3, tendões fibulares): três novos achados com `dx`, sem limiar numérico — **Rotura do fibular longo**, **Fratura do os peroneum** e **Músculo fibular quarto (variante anatômica)**. Fontes: Bianchi 2017 (PMID 28058662, texto completo), Brigido 2005 (PMID 16183934), Taljanovic 2015 (PMID 25590397), Davda 2017 (PMID 28736620), Precerutti 2014 (PMID 24883130), Lotito 2011 (PMID 21697026). O corte radiográfico de 6 mm não foi usado. Ver REFERENCIAS e PENDENTE_REVISAO.
+- Joelho e perna/panturrilha: sem alteração (pendências anteriores mantidas).
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 601 laudos (585 achados), 0 erros de console; Tornozelo com os 3 achados marcados: frases e impressão corretas, sem rolagem horizontal em 1400 e 390 px.

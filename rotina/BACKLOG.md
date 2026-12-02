@@ -60,3 +60,5 @@
 - [ ] Ombro: limiar de espessura do ligamento coracoumeral à US — ler texto completo de Tandon 2017 (PMID 28900523) e Park 2017 (PMID 28687319) antes de qualquer número (novo, 30/11)
 - [x] (01/12/2026) Punho: achado "Rotura da banda dorsal do ligamento escafossemilunar" inserido sem limiar (Gitto 2024, PMID 37001562, só resumo) — validar redação com o Dr. Ian
 - [ ] Punho: roturas da banda palmar do escafossemilunar, do ligamento colateral ulnar e do ulnolunar palmar à US (Gitto 2024; poucos casos) — ler texto completo e padronizar a técnica de varredura antes de inserir (novo, 01/12)
+- [x] (02/12/2026) Tornozelo: achados "Rotura do fibular longo", "Fratura do os peroneum" e "Músculo fibular quarto (variante anatômica)" inseridos (Bianchi 2017, PMID 28058662, texto completo; Brigido 2005, PMID 16183934; Taljanovic 2015, PMID 25590397; Davda 2017, PMID 28736620) — validar redação com o Dr. Ian; sem limiar numérico
+- [ ] Tornozelo: síndrome dolorosa do os peroneum (US normal na maioria; RM padrão) e síndrome do seio do tarso — buscar fonte de US com texto completo antes de inserir (novo, 02/12)
