@@ -299,3 +299,9 @@
 - Fila de push: patches 001 (01/12) e 002 (02/12) do Projeto aplicados com `git am` sobre a main (ade927e), 4 commits. Último push: 30/11/2026 (3 dias).
 - Lembrete técnico: nenhum item novo. Nova tentativa de obter técnica de pé, mão/dedos e músculos (ESSR foot.pdf e hand.pdf: erro do site; ESSR ankle em wikiMSK bloqueado por robots; PMC com verificação anti-robô; duas buscas no PubMed sobre técnica de varredura do antepé sem resultados). Sem fonte lida, nada inserido em `index.html`.
 - Testes: sem alteração de código; nada a testar além da integridade já verificada nos ciclos anteriores.
+
+## 04/12/2026 (sexta — funcionalidades)
+- Fila de push: patches 001 (01/12), 002 (02/12) e 003 (03/12) do Projeto aplicados com `git am` sobre a main (ade927e), 5 commits. Último push: 30/11/2026 (4 dias).
+- Nova função: painel recolhível **Atalhos de teclado** no console (lista `/`, Ctrl+K, Esc, Alt+Shift+C/W/P/N/Z), para tornar os atalhos existentes descobríveis. Não entra no laudo; nada é gravado nem enviado.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 601 laudos (585 achados), 0 erros de console; painel abre em 1400 e 390 px sem rolagem horizontal e sem aparecer no laudo.
+- Fontes: nenhuma (funcionalidade; sem conteúdo clínico).
