@@ -218,3 +218,7 @@ Resumo do que depende do Dr. Ian. O detalhe e as fontes de cada item estão nas 
 - **Ombro, tendinopatia calcária (alterado no app)**: a frase deixou de afirmar sempre "com sombra acústica posterior" e passou a "com ou sem sombra acústica posterior". Base: Farin 1995 (PMID 7707483; 951 pacientes; sombra nítida 79%, tênue 14%, ausente 7%; só resumo lido). Dr. Ian: validar a redação ou preferir variante por escolha (nítida/tênue/ausente).
 - **Ombro, limiar do ligamento coracoumeral**: Tandon 2017 (PMID 28900523) — PMC5573706 não fornece texto completo (só resumo; resumo cita corte 0,7 mm e média 1,2 mm no grupo capsulite, números pouco coerentes entre si). Park 2017 (PMID 28687319) sem PMCID. Nenhum número inserido; segue aguardando o texto completo.
 - **Cotovelo**: busca de critérios US do ligamento colateral ulnar (espessura/acurácia) retornou só 1 resultado (PMID 18312783), não avaliado em texto completo; nada inserido.
+
+## 08/12/2026 — terça, punho/mão e quadril/coxa
+- **Coxa (reto femoral, sartório, miosite ossificante)**: Lempainen 2022 (PMID 35303927; texto completo) não fornece critérios descritivos de US (foca em RM e conduta). Nada inserido. Dr. Ian: se desejar, pode-se acrescentar ao lembrete técnico da coxa a ressalva de que a US pode subestimar lesões pequenas da junção miotendínea distal e roturas do tendão central do reto femoral [verificar redação].
+- **Punho/mão**: sem alteração; achados dos 8 compartimentos extensores, dedo em gatilho, Stener e Guyon já cobertos.

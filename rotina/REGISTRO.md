@@ -320,3 +320,8 @@
 - Ombro: frase de **Tendinopatia calcária** ajustada de "com sombra acústica posterior" para "com ou sem sombra acústica posterior" (Farin 1995, PMID 7707483: sombra nítida 79%, tênue 14%, ausente 7%; só resumo). Sem outras mudanças em `index.html`.
 - Limiar do ligamento coracoumeral: PMC5573706 (Tandon 2017) não fornece texto completo → nada inserido. Cotovelo: sem alteração (ligamento colateral ulnar sem fonte de US avaliada).
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 601 laudos (585 achados), 0 erros de console.
+
+## 08/12/2026 (terça — conteúdo clínico: punho/mão, quadril/coxa)
+- Fila de push: patches 001–007 (01–07/12) do Projeto reaplicados sobre a main (ade927e): 001/002 via `git am`; 003, 004, 006, 007a e 007 reconstruídos a partir do texto/script inline (3 commits de reaplicação); 005 era nota resumida (já reconstruída no 006). Último push: 30/11/2026 (8 dias).
+- Coxa: PubMed (miosite ossificante, sartório/TFL) → só Lempainen 2022 (PMID 35303927, PMC8932115) útil e lido em texto completo, mas sem critérios descritivos de US (RM como padrão; US limitada em lesões distais pequenas). Nada inserido em `index.html`; referência e pendência registradas. Punho/mão: sem alteração.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 601 laudos (585 achados), 0 erros de console.
