@@ -294,3 +294,8 @@
 - Tornozelo (Item 3, tendões fibulares): três novos achados com `dx`, sem limiar numérico — **Rotura do fibular longo**, **Fratura do os peroneum** e **Músculo fibular quarto (variante anatômica)**. Fontes: Bianchi 2017 (PMID 28058662, texto completo), Brigido 2005 (PMID 16183934), Taljanovic 2015 (PMID 25590397), Davda 2017 (PMID 28736620), Precerutti 2014 (PMID 24883130), Lotito 2011 (PMID 21697026). O corte radiográfico de 6 mm não foi usado. Ver REFERENCIAS e PENDENTE_REVISAO.
 - Joelho e perna/panturrilha: sem alteração (pendências anteriores mantidas).
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 601 laudos (585 achados), 0 erros de console; Tornozelo com os 3 achados marcados: frases e impressão corretas, sem rolagem horizontal em 1400 e 390 px.
+
+## 03/12/2026 (quinta — rotinas de exame)
+- Fila de push: patches 001 (01/12) e 002 (02/12) do Projeto aplicados com `git am` sobre a main (ade927e), 4 commits. Último push: 30/11/2026 (3 dias).
+- Lembrete técnico: nenhum item novo. Nova tentativa de obter técnica de pé, mão/dedos e músculos (ESSR foot.pdf e hand.pdf: erro do site; ESSR ankle em wikiMSK bloqueado por robots; PMC com verificação anti-robô; duas buscas no PubMed sobre técnica de varredura do antepé sem resultados). Sem fonte lida, nada inserido em `index.html`.
+- Testes: sem alteração de código; nada a testar além da integridade já verificada nos ciclos anteriores.

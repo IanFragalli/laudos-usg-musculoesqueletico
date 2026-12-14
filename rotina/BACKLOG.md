@@ -62,3 +62,4 @@
 - [ ] Punho: roturas da banda palmar do escafossemilunar, do ligamento colateral ulnar e do ulnolunar palmar à US (Gitto 2024; poucos casos) — ler texto completo e padronizar a técnica de varredura antes de inserir (novo, 01/12)
 - [x] (02/12/2026) Tornozelo: achados "Rotura do fibular longo", "Fratura do os peroneum" e "Músculo fibular quarto (variante anatômica)" inseridos (Bianchi 2017, PMID 28058662, texto completo; Brigido 2005, PMID 16183934; Taljanovic 2015, PMID 25590397; Davda 2017, PMID 28736620) — validar redação com o Dr. Ian; sem limiar numérico
 - [ ] Tornozelo: síndrome dolorosa do os peroneum (US normal na maioria; RM padrão) e síndrome do seio do tarso — buscar fonte de US com texto completo antes de inserir (novo, 02/12)
+- [ ] Lembrete técnico (pé, mão/dedos, coxa/panturrilha): nova tentativa em 03/12 sem sucesso (PDFs ESSR com erro/bloqueio; PubMed sem artigo de técnica). Aguardar PDFs anexados pelo Dr. Ian (novo, 03/12)
