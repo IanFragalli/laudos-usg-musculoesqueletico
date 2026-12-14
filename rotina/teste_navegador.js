@@ -1,5 +1,6 @@
 // Teste de fumaça no navegador (Chromium headless) do LaudoFlow.
 // Uso: node rotina/teste_navegador.js [caminho/index.html]   (requer o módulo "playwright")
+// Celular: LARGURA=390 node rotina/teste_navegador.js   (também confere rolagem horizontal; padrão 1400)
 // Para cada segmento e modelo: laudo normal ("Tudo normal") e, para CADA achado do banco, laudo com
 // só esse achado marcado. Confere: erros de console, marcadores vazados ({{ }} [[ ]]), "undefined"/"NaN",
 // e se o achado marcado aparece no relatório. Sai com código 1 se houver problema.
@@ -8,7 +9,7 @@ const path = require("path");
 const arq = path.resolve(process.argv[2] || "index.html");
 const vaza = /\{\{|\}\}|\[\[|\]\]|undefined|NaN|\[object|\bnull\b/;
 (async () => {
-  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1400, height: 900 } });
+  const b = await chromium.launch(); const larg = +process.env.LARGURA || 1400; const p = await b.newPage({ viewport: { width: larg, height: larg < 800 ? 800 : 900 } });
   const consErr = []; let prob = 0, nAchados = 0, nLaudos = 0;
   p.on("console", m => { if (m.type() === "error") consErr.push(m.text()); });
   p.on("pageerror", e => consErr.push(String(e)));
@@ -25,6 +26,7 @@ const vaza = /\{\{|\}\}|\[\[|\]\]|undefined|NaN|\[object|\bnull\b/;
       nLaudos++;
       if (vaza.test(rel + imp)) bad("normal", sn, mv, (rel + imp).match(vaza)[0]);
       if (rel.trim().length < 50) bad("laudo normal vazio", sn, mv);
+      if (await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) bad("rolagem horizontal", sn, mv, larg + " px");
       const nRows = (await p.$$("#itens .row")).length;
       for (let r = 0; r < nRows; r++) {
         await p.click("#reset");                                     // estado limpo: tudo normal
