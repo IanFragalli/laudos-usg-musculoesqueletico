@@ -309,3 +309,8 @@
 ## 05/12/2026 (sábado — revisão)
 - Fila de push: patches 001–004 aplicados sobre a main (ade927e). O patch 005 do Projeto era apenas uma nota resumida (sem diff); suas alterações de documentação foram reconstruídas em 06/12: painel A de PENDENTE_REVISAO atualizado com os achados novos de 30/11–02/12 e o painel de atalhos.
 - Revisão de terminologia/ortografia: sem ocorrências no texto clínico (conforme registro original). Testes: 601 laudos, 0 erros de console.
+
+## 06/12/2026 (domingo — busca de evidências)
+- Fila de push: patches 001–004 do Projeto aplicados (001/002 via `git am`; 003/004 reaplicados à mão a partir do texto, pois vieram inline) e documentação do 005 reconstruída. Último push: 30/11/2026 (6 dias).
+- Busca no PubMed (placa plantar, neuroma de Morton, síndrome do seio do tarso, síndrome do os peroneum): só revisões gerais com resumo; nenhum texto completo de US lido. Nada inserido em `index.html`. Candidatas registradas no BACKLOG (Hodes 2018 PMID 30322488; Flores 2024 PMID 38512730).
+- Fontes: nenhuma incorporada ao app (sem alteração de conteúdo clínico).
