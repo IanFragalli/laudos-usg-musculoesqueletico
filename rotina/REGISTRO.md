@@ -314,3 +314,9 @@
 - Fila de push: patches 001–004 do Projeto aplicados (001/002 via `git am`; 003/004 reaplicados à mão a partir do texto, pois vieram inline) e documentação do 005 reconstruída. Último push: 30/11/2026 (6 dias).
 - Busca no PubMed (placa plantar, neuroma de Morton, síndrome do seio do tarso, síndrome do os peroneum): só revisões gerais com resumo; nenhum texto completo de US lido. Nada inserido em `index.html`. Candidatas registradas no BACKLOG (Hodes 2018 PMID 30322488; Flores 2024 PMID 38512730).
 - Fontes: nenhuma incorporada ao app (sem alteração de conteúdo clínico).
+
+## 07/12/2026 (segunda — conteúdo clínico: ombro e cotovelo)
+- Fila de push: patches 001–006 do Projeto (01–06/12) reaplicados sobre a main (ade927e): 001 e 002 com `git am`; 003, 004 e 006 (inline no Projeto) reconstruídos a partir do texto; 005 era nota resumida (já reconstruída no 006). Último push: 30/11/2026 (7 dias).
+- Ombro: frase de **Tendinopatia calcária** ajustada de "com sombra acústica posterior" para "com ou sem sombra acústica posterior" (Farin 1995, PMID 7707483: sombra nítida 79%, tênue 14%, ausente 7%; só resumo). Sem outras mudanças em `index.html`.
+- Limiar do ligamento coracoumeral: PMC5573706 (Tandon 2017) não fornece texto completo → nada inserido. Cotovelo: sem alteração (ligamento colateral ulnar sem fonte de US avaliada).
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 601 laudos (585 achados), 0 erros de console.
