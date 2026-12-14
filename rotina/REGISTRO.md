@@ -305,3 +305,7 @@
 - Nova função: painel recolhível **Atalhos de teclado** no console (lista `/`, Ctrl+K, Esc, Alt+Shift+C/W/P/N/Z), para tornar os atalhos existentes descobríveis. Não entra no laudo; nada é gravado nem enviado.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 601 laudos (585 achados), 0 erros de console; painel abre em 1400 e 390 px sem rolagem horizontal e sem aparecer no laudo.
 - Fontes: nenhuma (funcionalidade; sem conteúdo clínico).
+
+## 05/12/2026 (sábado — revisão)
+- Fila de push: patches 001–004 aplicados sobre a main (ade927e). O patch 005 do Projeto era apenas uma nota resumida (sem diff); suas alterações de documentação foram reconstruídas em 06/12: painel A de PENDENTE_REVISAO atualizado com os achados novos de 30/11–02/12 e o painel de atalhos.
+- Revisão de terminologia/ortografia: sem ocorrências no texto clínico (conforme registro original). Testes: 601 laudos, 0 erros de console.

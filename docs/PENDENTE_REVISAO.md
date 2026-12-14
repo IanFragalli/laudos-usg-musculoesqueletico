@@ -11,6 +11,7 @@ Resumo do que depende do Dr. Ian. O detalhe e as fontes de cada item estão nas 
 - Quadril: reto femoral proximal (rotura e tendinite calcária), aumento do piriforme, espaço isquiofemoral reduzido.
 - Joelho: bíceps femoral distal (inserção/bursa), tendinopatia calcária do poplíteo (relato de caso único; manter?), tendinopatia do semimembranoso/semitendinoso distal.
 - Perna/panturrilha: coleção interaponeurótica gastrocnêmio-sóleo. Tornozelo: tenossinovite do FLH (manter ou retirar o fecho "correlacionar com impacto posterior/os trigonum").
+- Achados novos (30/11–02/12): ombro — restrição da rotação externa à varredura dinâmica (capsulite adesiva, sem limiar). Punho — rotura da banda dorsal do ligamento escafossemilunar (Gitto 2024). Tornozelo — rotura do fibular longo, fratura do os peroneum, músculo fibular quarto (variante). Funcionalidade — painel "Atalhos de teclado" (04/12).
 - Lembrete técnico do exame (ombro, joelho, cotovelo, punho, quadril, tornozelo): conferir redação e a citação oficial das diretrizes ESSR [verificar].
 - Aviso do navegador ao fechar a aba (27/11): sem conteúdo clínico; apenas confirmar que o comportamento agrada.
 
