@@ -1113,13 +1113,18 @@ function textoDoLaudo() {
   L.push("", "IMPRESSÃO"); [...oImp.children].forEach(e => L.push(linhaTxt(e)));
   return L.join("\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
 }
-/* conferência leve ao emitir (imprimir/copiar/Word): avisa se paciente ou data estiverem vazios; não bloqueia */
+/* conferência leve ao emitir (imprimir/copiar/Word): avisa se paciente ou data estiverem vazios e se restam medidas em branco ("....."); não bloqueia */
 let tAvisoEmit = null;
 function conferirIdent() {
   const f = []; if (!ident.pac.trim()) f.push("paciente"); if (!ident.dt) f.push("data");
+  const corpo = [oRel, oObs, oImp, oCompBox.style.display !== "none" ? oComp : null].filter(Boolean).map(e => e.textContent).join(" ");
+  const brancos = (corpo.match(/\.{5,}/g) || []).length;
   clearTimeout(tAvisoEmit);
-  if (!f.length) { avisoEmit.hidden = true; avisoEmit.textContent = ""; return; }
-  const m = "Atenção: " + f.join(" e ") + " não preenchido" + (f.length > 1 ? "s" : "") + ".";
+  if (!f.length && !brancos) { avisoEmit.hidden = true; avisoEmit.textContent = ""; return; }
+  const p = [];
+  if (f.length) p.push(f.join(" e ") + " não preenchido" + (f.length > 1 ? "s" : ""));
+  if (brancos) p.push(brancos + (brancos > 1 ? " medidas em branco" : " medida em branco") + " (.....) no laudo");
+  const m = "Atenção: " + p.join("; ") + ".";
   avisoEmit.textContent = m; avisoEmit.hidden = false; avisoBar.textContent = m;
   tAvisoEmit = setTimeout(() => { avisoEmit.hidden = true; }, 8000);
 }
