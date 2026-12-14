@@ -228,3 +228,7 @@ Resumo do que depende do Dr. Ian. O detalhe e as fontes de cada item estão nas 
 - **Pé, neuroma de Morton**: Park 2011 (PMID 21683509; só resumo; 14 neuromas) descreve o "sinal da folha de ginkgo" (71%); fonte pequena, os autores pedem confirmação → NÃO inserido. O achado "Neuroma de Morton" já existente permanece sem alteração.
 - **Joelho, cisto ganglionar tibiofibular proximal/neuropatia fibular**: só revisões cirúrgicas (PMIDs 35696835, 31215635), sem critério de US → nada inserido.
 - **Ferramenta**: `teste_navegador.js` agora também testa os "Outros achados" (63 que antes ficavam fora do teste).
+
+## 10/12/2026 — quinta, rotinas de exame
+- **Lembrete técnico (alterado no app; 2 itens novos)**: (1) *Mão, polias digitais* — a polia normal nem sempre é visualizada e a rotura completa foi diagnosticada sobretudo pelo sinal indireto de afastamento (bowstringing) dos flexores à flexão contra resistência (Martinoli 2000, PMID 10963423; só resumo; 16 escaladores — casuística pequena e de equipamento da época); o número de dedos normais com polia visível (16/40) NÃO foi inserido. (2) *Ombro* — examinar o ombro todo pelo protocolo, não só a área sintomática (Gupta e Robinson 2015, PMID 26021582; só resumo). Dr. Ian: validar a redação e se prefere manter o item das polias no lembrete [verificar].
+- **Lembrete técnico, pé/antepé e demais itens da mão**: ESSR foot.pdf segue indisponível (erro do site) e três buscas no PubMed não trouxeram artigo de técnica de varredura do antepé; nada inserido. Aguardar PDFs ESSR anexados pelo Dr. Ian.

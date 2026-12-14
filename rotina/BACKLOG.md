@@ -72,3 +72,6 @@
 - [x] (09/12/2026) `teste_navegador.js` passou a cobrir os "Outros achados" (grupos sem item de rotina)
 - [ ] (09/12) Pé: neuroma de Morton — "sinal da folha de ginkgo" (Park 2011, PMID 21683509; só resumo, amostra pequena) — aguardar confirmação em estudo maior antes de inserir
 - [ ] (09/12) Joelho: cisto ganglionar tibiofibular proximal — só literatura cirúrgica (PMIDs 35696835, 31215635); buscar fonte de US antes de inserir
+- [x] (10/12/2026) Lembrete técnico: item "Mão, polias digitais" (bowstringing; Martinoli 2000, PMID 10963423, só resumo) e item do ombro "examinar o ombro todo, não só a área sintomática" (Gupta e Robinson 2015, PMID 26021582, só resumo) — validar redação com o Dr. Ian
+- [ ] (10/12) Mão: polias do polegar (A1, variável, oblíqua, A2) à US — Hoffman 2023 (PMID 35077024, estudo cadavérico, só resumo); ler texto completo e padronizar a técnica antes de acrescentar ao lembrete ou ao achado "Dedo em gatilho do polegar"
+- [ ] (10/12) Cotovelo: Mezian 2021 (PMID 34593096) — checklist de técnica para iniciantes; obter texto completo antes de usar no lembrete
