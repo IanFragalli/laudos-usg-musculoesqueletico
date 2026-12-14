@@ -359,3 +359,10 @@
 - Busca no PubMed (calcificação do manguito: morfologia à US; LCU do cotovelo à US; neuroma de Morton): leitura completa de Chen 2025 (PMID 40008825), que traz as definições das classificações de US de Farin–Jaroma e Chiou; LCU só em resumo (Lobb 2023, Chalmers 2021); Morton sem resultado novo. Proposta registrada em PENDENTE_REVISAO e BACKLOG; nada inserido em `index.html` (regra de domingo).
 - Testes: sem alteração em `index.html` hoje; teste de base na árvore reaplicada conforme acima.
 - Fontes: nenhuma nova no app.
+
+## 14/12/2026 (segunda — conteúdo clínico: ombro e cotovelo)
+- Fila de push: patches 001–013 do Projeto (01–13/12) reaplicados sobre a main (ade927e), que continua sem push: 001/002 via `git am`; os demais reconstruídos a partir do texto/script inline (005 era nota resumida, já reconstruída no 006). Último push: 30/11/2026 (14 dias).
+- Cotovelo (nervo ulnar): PMIDs das meta-análises de CSA conferidos no PubMed — Chang 2018 (28888384) e Haj-Mirzaian 2020 (32960671; só resumos). O nível do epicôndilo medial tem o melhor desempenho (corte > 10–10,5 mm²). Mudanças em `index.html` (2 commits): (1) achado "Neuropatia compressiva do ulnar": medida "ao nível do epicôndilo medial", com o "até 10 mm²" mantido; (2) Lembrete técnico: frase sobre o nível de medida do nervo ulnar e fontes. Nota de "posição padronizada do cotovelo" NÃO inserida (meta-análise de 2020: sem efeito da flexão).
+- Ombro/cotovelo, outras buscas (bursite olecraneana, peitoral maior, nervo supraescapular): sem fonte de US nova com critérios; nada inserido.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK em 1400 e 390 px — 664 laudos (648 achados), 0 erros de console, sem rolagem horizontal; Cotovelo: laudo normal e com "Neuropatia compressiva" marcada corretos; Lembrete técnico com a frase nova; Joelho com os 2 achados de fabela em "Outros achados".
+- Fontes: Haj-Mirzaian 2020 (PMID 32960671) e Chang 2018 (PMID 28888384), só resumos.
