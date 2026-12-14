@@ -353,3 +353,9 @@
 - Conferência no PubMed dos PMIDs/DOIs usados desde 01/12 (Farin, Martinoli, Gupta e Robinson, Driessen, Lai, Gitto, Bianchi, Chiou): todos coincidem; registrado em REFERENCIAS.
 - Testes: sem alteração em `index.html` hoje (só documentação); teste de base na árvore reaplicada conforme acima.
 - Fontes: nenhuma nova no app (somente conferência).
+
+## 13/12/2026 (domingo — busca de evidências)
+- Fila de push: patches 001–012 do Projeto (01–12/12) reaplicados sobre a main (ade927e), que continua sem push: 001/002 via `git am`; os demais reconstruídos a partir do texto/script inline (005 era nota resumida, já reconstruída no 006). 21 commits sobre a main. Último push: 30/11/2026 (13 dias). Árvore reaplicada validada: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 664 laudos (648 achados), 0 erros de console.
+- Busca no PubMed (calcificação do manguito: morfologia à US; LCU do cotovelo à US; neuroma de Morton): leitura completa de Chen 2025 (PMID 40008825), que traz as definições das classificações de US de Farin–Jaroma e Chiou; LCU só em resumo (Lobb 2023, Chalmers 2021); Morton sem resultado novo. Proposta registrada em PENDENTE_REVISAO e BACKLOG; nada inserido em `index.html` (regra de domingo).
+- Testes: sem alteração em `index.html` hoje; teste de base na árvore reaplicada conforme acima.
+- Fontes: nenhuma nova no app.

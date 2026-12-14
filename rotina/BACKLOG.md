@@ -78,3 +78,5 @@
 - [x] (11/12/2026) Aviso ao emitir passou a contar medidas em branco ("....."), além de paciente/data (Imprimir/Copiar/Word; não bloqueia). Sem conteúdo clínico
 - [x] (11/12/2026) `teste_navegador.js` com `LARGURA=390` (celular) e conferência de rolagem horizontal — item de 28/11 atendido para celular; falta só a impressão A4
 - [x] (12/12/2026) Revisão de sábado: painel A de PENDENTE_REVISAO atualizado (07–11/12); PMIDs/DOIs dos achados e frases novos conferidos no PubMed; varredura de ortografia/terminologia sem erros novos
+- [ ] (13/12, evidência) Ombro: descritor opcional de morfologia da calcificação (Farin–Jaroma / Chiou) — definições em Chen 2025 (PMID 40008825, texto completo, fonte secundária); ler Chiou 2010 (PMID 20032222) em texto completo antes de inserir; decisão do Dr. Ian
+- [ ] (13/12, evidência) Cotovelo: LCU em arremessadores (Lobb 2023 PMID 35864196; Chalmers 2021 PMID 32650069) — só resumo, sem limiar; no máximo respaldo para a comparação contralateral

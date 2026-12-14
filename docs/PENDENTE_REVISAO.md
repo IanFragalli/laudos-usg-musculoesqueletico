@@ -236,3 +236,8 @@ Resumo do que depende do Dr. Ian. O detalhe e as fontes de cada item estão nas 
 
 ## 11/12/2026 — sexta, funcionalidades
 - **Aviso de medidas em branco ao emitir (alterado no app; sem conteúdo clínico)**: ao imprimir, copiar ou baixar Word, o aviso agora também informa quantos campos "....." ainda estão em branco no laudo. Dr. Ian: confirmar se o comportamento agrada (ele não bloqueia a emissão). Os modelos normais de Punho (área do mediano) e Pé modelo 1 (tendão calcâneo) trazem uma medida em branco por padrão, então o aviso aparece neles até o preenchimento.
+
+## 13/12/2026 — domingo, busca de evidências (nada alterado no app)
+- **Ombro, descritor de morfologia da calcificação (proposta; NÃO inserida)**: Chen 2025 (PMID 40008825; texto completo lido) reproduz as classificações de US de Farin–Jaroma (sombra nítida/tênue/ausente) e de Chiou (arciforme, fragmentada/puntiforme, nodular, cística), com concordância interobservador quase perfeita, mas sem relação com o resultado da aspiração e sem definir a fase da doença. Opções para o Dr. Ian: (a) manter a frase atual ("com ou sem sombra acústica posterior"); (b) acrescentar um item opcional de morfologia (arciforme / fragmentada / nodular / cística) — as definições vêm de fonte secundária e as originais (Chiou 2010) só em resumo [verificar antes de inserir]. Não usar o tamanho (15 mm) como critério diagnóstico.
+- **Cotovelo, ligamento colateral ulnar**: Lobb 2023 e Chalmers 2021 (só resumo) mostram espessamento e frouxidão em arremessadores, sem valor de corte → nada inserido; ficam como respaldo para a comparação com o lado contralateral.
+- **Pé, neuroma de Morton (acurácia da US)**: busca sem resultado novo; "sinal da folha de ginkgo" segue pendente.
