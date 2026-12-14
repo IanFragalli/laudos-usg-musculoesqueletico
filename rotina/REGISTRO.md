@@ -345,3 +345,11 @@
 - Ferramenta: `teste_navegador.js` aceita `LARGURA=390` (celular) e passa a conferir rolagem horizontal em cada laudo normal.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK em 1400 e 390 px — 664 laudos (648 achados), 0 erros de console, sem rolagem horizontal; aviso conferido em Punho (sem identificação / identificado), Pé modelo 1 e Ombro (sem aviso quando não há medida em branco e a identificação está completa).
 - Fontes: nenhuma (funcionalidade; sem conteúdo clínico).
+
+## 12/12/2026 (sábado — revisão)
+- Fila de push: patches 001–011 do Projeto (01–11/12) reaplicados sobre a main (ade927e), que continua sem push: 001/002 via `git am`; 003, 004, 006, 007a, 007, 008, 009a, 009, 010 e 011 reconstruídos a partir do texto/script inline (o 005 era nota resumida, já reconstruída no 006). Último push: 30/11/2026 (12 dias). Árvore reaplicada validada: `verificar_integridade.js` OK; `teste_navegador.js` OK — 664 laudos (648 achados), 0 erros de console.
+- Revisão de terminologia/ortografia no banco de textos (varredura de palavras raras próximas de palavras frequentes, espaços/pontuação duplicados, "Doppler", unidades mm²): sem erros novos. Seguem para decisão do Dr. Ian: "anecoico"→"anecogênico" e os 8 achados sem `dx` (painel B).
+- Painel A de PENDENTE_REVISAO atualizado com as alterações de 07–11/12 (calcária do ombro, fabela, lembrete técnico, aviso de medidas em branco).
+- Conferência no PubMed dos PMIDs/DOIs usados desde 01/12 (Farin, Martinoli, Gupta e Robinson, Driessen, Lai, Gitto, Bianchi, Chiou): todos coincidem; registrado em REFERENCIAS.
+- Testes: sem alteração em `index.html` hoje (só documentação); teste de base na árvore reaplicada conforme acima.
+- Fontes: nenhuma nova no app (somente conferência).
