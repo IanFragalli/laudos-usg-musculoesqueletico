@@ -43,6 +43,18 @@ const vaza = /\{\{|\}\}|\[\[|\]\]|undefined|NaN|\[object|\bnull\b/;
           await (await (await (await p.$$("#itens .row"))[r].$$("li.find"))[i].$("input")).click();   // desmarca
         }
       }
+      // "Outros achados" (grupos sem item de rotina, caixa #extras): um laudo por achado
+      await p.click("#reset");
+      const nomesExtra = await p.$$eval("#extras input[type=checkbox]", l => l.map(x => x.getAttribute("aria-label")));
+      for (const nome of nomesExtra) {
+        await p.click("#reset");
+        const cb = await p.$(`#extras input[type=checkbox][aria-label="${nome.replace(/"/g, '\\"')}"]`);
+        if (!cb) { bad("extra não encontrado", sn, mv, nome); continue; }
+        await cb.click(); nAchados++; nLaudos++;
+        rel = await p.$eval("#oRel", e => e.innerText); imp = await p.$eval("#oImp", e => e.innerText);
+        if (vaza.test(rel + imp)) bad("vazamento (extra)", sn, mv, nome, (rel + imp).match(vaza)[0]);
+        if (!imp.trim()) bad("impressão vazia (extra)", sn, mv, nome);
+      }
     }
   }
   if (consErr.length) { prob++; console.log("ERROS DE CONSOLE:", [...new Set(consErr)].slice(0, 5)); }
