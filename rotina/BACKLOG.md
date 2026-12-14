@@ -68,3 +68,7 @@
 - [x] (07/12/2026) Ombro: tendinopatia calcária — frase "com ou sem sombra acústica posterior" (Farin 1995, PMID 7707483, resumo) — validar redação com o Dr. Ian
 - [ ] Ombro: limiar do ligamento coracoumeral — PMC5573706 sem texto completo (07/12); buscar PDF do artigo (Dr. Ian) ou outra fonte; descritor de morfologia (Chiou 2010) segue pendente
 - [ ] (08/12) Coxa: tendão central (septo) do reto femoral — Lempainen 2022 (PMID 35303927) descreve anatomia/RM, sem critério de US; buscar fonte de US antes de achado novo. Opcional: ressalva de limitação da US no lembrete técnico da coxa (decisão do Dr. Ian)
+- [x] (09/12/2026) Joelho: achados "Fabela (variante anatômica)" e "Síndrome da fabela (dor posterolateral)" inseridos (Driessen 2014, PMID 24666711; Lai 2025, PMID 39966777; texto completo) — validar redação com o Dr. Ian; sem limiar numérico
+- [x] (09/12/2026) `teste_navegador.js` passou a cobrir os "Outros achados" (grupos sem item de rotina)
+- [ ] (09/12) Pé: neuroma de Morton — "sinal da folha de ginkgo" (Park 2011, PMID 21683509; só resumo, amostra pequena) — aguardar confirmação em estudo maior antes de inserir
+- [ ] (09/12) Joelho: cisto ganglionar tibiofibular proximal — só literatura cirúrgica (PMIDs 35696835, 31215635); buscar fonte de US antes de inserir

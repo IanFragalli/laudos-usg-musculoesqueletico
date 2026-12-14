@@ -325,3 +325,10 @@
 - Fila de push: patches 001–007 (01–07/12) do Projeto reaplicados sobre a main (ade927e): 001/002 via `git am`; 003, 004, 006, 007a e 007 reconstruídos a partir do texto/script inline (3 commits de reaplicação); 005 era nota resumida (já reconstruída no 006). Último push: 30/11/2026 (8 dias).
 - Coxa: PubMed (miosite ossificante, sartório/TFL) → só Lempainen 2022 (PMID 35303927, PMC8932115) útil e lido em texto completo, mas sem critérios descritivos de US (RM como padrão; US limitada em lesões distais pequenas). Nada inserido em `index.html`; referência e pendência registradas. Punho/mão: sem alteração.
 - Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 601 laudos (585 achados), 0 erros de console.
+
+## 09/12/2026 (quarta — conteúdo clínico: joelho, perna/panturrilha, tornozelo/pé)
+- Fila de push: patches 001–008 do Projeto (01–08/12) reaplicados sobre a main (ade927e), que continua sem push: 001/002 via `git am`; 003, 004, 006, 007a, 007 e 008 reconstruídos a partir do texto/script inline (2 commits de reaplicação); 005 era nota resumida (já reconstruída no 006). Último push: 30/11/2026 (9 dias).
+- Joelho: dois novos achados em "Outros achados", grupo "Cabeça lateral do gastrocnêmio — fabela (região posterolateral)": **Fabela (variante anatômica)** e **Síndrome da fabela (dor posterolateral)**, com `dx`, sem limiar numérico. Fontes (texto completo): Driessen 2014 (PMID 24666711), Lai 2025 (PMID 39966777). Ver REFERENCIAS e PENDENTE_REVISAO.
+- Ferramenta: `teste_navegador.js` agora testa também os "Outros achados" (antes fora do teste; +63 achados).
+- Pé/perna/panturrilha: sem alteração. Morton (sinal da folha de ginkgo, Park 2011) e cisto tibiofibular proximal só com fonte fraca/cirúrgica → registrados, não inseridos.
+- Testes: `verificar_integridade.js` OK (13 segmentos, 39 catálogos); `teste_navegador.js` OK — 664 laudos (648 achados), 0 erros de console; Joelho com cada achado de fabela marcado: frase e impressão corretas, sem vazamento de marcadores e sem rolagem horizontal em 390 px.
